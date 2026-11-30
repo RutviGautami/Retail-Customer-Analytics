@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Retail Revenue, RFM &amp; Customer Analytics Dashboard — Rutvi Gautami</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+  <style>
+    :root {
+      --bg: #0f071a;
+      --card: #1a0d2b;
+      --border: rgba(244, 114, 182, 0.24);
+      --text: #fdf4ff;
+      --muted: #d8b4fe;
+      --pink: #ec4899;
+      --coral: #fb7185;
+      --violet: #a855f7;
+      --mint: #34d399;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      padding: 28px 20px 60px;
+    }
+    .wrap { max-width: 1120px; margin: 0 auto; }
+    header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 16px; margin-bottom: 24px; }
+    h1 { margin: 0; font-size: 1.8rem; }
+    .sub { color: var(--muted); font-size: 0.92rem; margin-top: 4px; }
+    .pill { padding: 6px 14px; border-radius: 999px; border: 1px solid var(--border); background: rgba(236,72,153,0.12); color: #fbcfe8; font-size: 0.8rem; text-decoration: none; }
+    .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(185px, 1fr)); gap: 14px; margin-bottom: 22px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 18px; padding: 18px; }
+    .kpi-label { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); }
+    .kpi-val { font-size: 1.75rem; font-weight: 800; margin-top: 6px; color: #fff; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(330px, 1fr)); gap: 18px; margin-bottom: 22px; }
+    h2 { margin: 0 0 12px; font-size: 1.05rem; color: #fbcfe8; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.88rem; }
+    th, td { text-align: left; padding: 10px 8px; border-bottom: 1px solid rgba(255,255,255,0.08); }
+    th { color: var(--muted); font-size: 0.78rem; text-transform: uppercase; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <h1>Retail Revenue, RFM &amp; Customer Analytics</h1>
+        <div class="sub">SQLite Window Queries + Python Pandas RFM + Scikit-Learn K-Means Segmentation (Mall Customers &amp; Orders DB)</div>
+      </div>
+      <a class="pill" href="https://github.com/RutviGautami/Retail-Customer-Analytics" target="_blank">View Source &amp; SQL Queries ↗</a>
+    </header>
+
+    <section class="kpis" id="kpiRow"></section>
+
+    <section class="grid">
+      <div class="card">
+        <h2>Monthly Revenue vs. Profit Trend (SQL LAG &amp; CTE)</h2>
+        <canvas id="monthlyChart"></canvas>
+      </div>
+      <div class="card">
+        <h2>Revenue Share by Product Category</h2>
+        <canvas id="catChart"></canvas>
+      </div>
+      <div class="card">
+        <h2>RFM Customer Value Segments</h2>
+        <canvas id="rfmChart"></canvas>
+      </div>
+      <div class="card">
+        <h2>Regional Revenue vs. Profit Breakdown</h2>
+        <canvas id="regionChart"></canvas>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Behavioral Segmentation Summary (Mall_Customers.csv — K-Means K=5)</h2>
+      <table>
+        <thead>
+          <tr><th>Cluster</th><th>Customers</th><th>Avg Annual Income (k$)</th><th>Avg Spending Score (1-100)</th></tr>
+        </thead>
+        <tbody id="clusterBody"></tbody>
+      </table>
+    </section>
+  </div>
+
+  <script>
+    fetch("./summary.json")
+      .then((r) => r.json())
+      .then((d) => {
+        const k = d.kpis;
+        const kpis = [
+          { label: "Total Revenue", val: "₹" + (k.total_revenue / 100000).toFixed(2) + "L" },
+          { label: "Net Profit", val: "₹" + (k.total_profit / 100000).toFixed(2) + "L" },
+          { label: "Avg Order Value", val: "₹" + k.avg_order_value.toLocaleString() },
+          { label: "Repeat Buyers", val: k.repeat_buyer_pct + "%" },
+          { label: "Top 20% Pareto Share", val: k.pareto_top20_revenue_share_pct + "%" }
+        ];
+        document.getElementById("kpiRow").innerHTML = kpis
+          .map((item) => `<div class="card"><div class="kpi-label">${item.label}</div><div class="kpi-val">${item.val}</div></div>`)
+          .join("");
+
+        new Chart(document.getElementById("monthlyChart"), {
+          type: "line",
+          data: {
+            labels: d.monthly.map((m) => m.month),
+            datasets: [
+              { label: "Revenue", data: d.monthly.map((m) => m.revenue), borderColor: "#ec4899", tension: 0.3 },
+              { label: "Profit", data: d.monthly.map((m) => m.profit), borderColor: "#34d399", tension: 0.3 }
+            ]
+          },
+          options: { plugins: { legend: { labels: { color: "#fdf4ff" } } }, scales: { x: { ticks: { color: "#d8b4fe" } }, y: { ticks: { color: "#d8b4fe" } } } }
+        });
+
+        new Chart(document.getElementById("catChart"), {
+          type: "doughnut",
+          data: {
+            labels: d.categories.map((c) => c.category),
+            datasets: [{ data: d.categories.map((c) => c.revenue), backgroundColor: ["#ec4899", "#fb7185", "#a855f7", "#34d399"] }]
+          },
+          options: { plugins: { legend: { labels: { color: "#fdf4ff" } } } }
+        });
+
+        new Chart(document.getElementById("rfmChart"), {
+          type: "bar",
+          data: {
+            labels: d.rfm_segments.map((s) => s.segment),
+            datasets: [{ label: "Segment Revenue (₹)", data: d.rfm_segments.map((s) => s.total_revenue), backgroundColor: "#a855f7" }]
+          },
+          options: { plugins: { legend: { labels: { color: "#fdf4ff" } } }, scales: { x: { ticks: { color: "#d8b4fe" } }, y: { ticks: { color: "#d8b4fe" } } } }
+        });
+
+        new Chart(document.getElementById("regionChart"), {
+          type: "bar",
+          data: {
+            labels: d.regions.map((r) => r.region),
+            datasets: [
+              { label: "Revenue", data: d.regions.map((r) => r.revenue), backgroundColor: "#fb7185" },
+              { label: "Profit", data: d.regions.map((r) => r.profit), backgroundColor: "#34d399" }
+            ]
+          },
+          options: { plugins: { legend: { labels: { color: "#fdf4ff" } } }, scales: { x: { ticks: { color: "#d8b4fe" } }, y: { ticks: { color: "#d8b4fe" } } } }
+        });
+
+        document.getElementById("clusterBody").innerHTML = d.mall_clusters
+          .map((c) => `<tr><td>Cluster ${c.cluster}</td><td>${c.count}</td><td>$${c.avg_income}k</td><td>${c.avg_score}</td></tr>`)
+          .join("");
+      });
+  </script>
+</body>
+</html>

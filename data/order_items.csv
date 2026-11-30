@@ -1,0 +1,2179 @@
+item_id,order_id,category,product_name,quantity,unit_price,line_revenue
+1,1,Home & Living,Ceramic Desk Lamp,3,1953.85,4982.32
+2,2,Electronics,Wireless Mouse,1,1493.85,1493.85
+3,3,Home & Living,Minimalist Organizer,1,899.0,764.15
+4,4,Electronics,USB-C Hub,1,2199.0,1979.1
+5,5,Stationery & Books,Hardcover Dot Journal,1,549.0,439.2
+6,6,Electronics,Mechanical Keyboard,1,3899.0,3899.0
+7,7,Electronics,Noise-Canceling Headset,1,5173.85,4397.77
+8,8,Apparel,Cotton Jacket,1,2799.0,2799.0
+9,9,Apparel,Cotton Jacket,2,2799.0,5598.0
+10,10,Electronics,Noise-Canceling Headset,1,4499.0,4499.0
+11,11,Stationery & Books,Hardcover Dot Journal,1,631.35,631.35
+12,12,Apparel,Linen Tote,1,799.0,799.0
+13,13,Electronics,Noise-Canceling Headset,1,4499.0,4049.1
+14,14,Home & Living,Minimalist Organizer,1,1033.85,930.46
+15,15,Home & Living,Ergonomic Cushion,1,1499.0,1274.15
+16,16,Home & Living,Ceramic Desk Lamp,2,1699.0,3398.0
+17,17,Electronics,USB-C Hub,1,2199.0,1759.2
+18,18,Electronics,USB-C Hub,1,2199.0,1869.15
+19,19,Electronics,Noise-Canceling Headset,1,4499.0,4274.05
+20,20,Apparel,Running Sneakers,1,4023.85,4023.85
+21,21,Home & Living,Minimalist Organizer,1,1033.85,1033.85
+22,22,Home & Living,Ceramic Desk Lamp,3,1699.0,4587.3
+23,23,Apparel,Cotton Jacket,2,2799.0,5038.2
+24,24,Electronics,Wireless Mouse,3,1299.0,3897.0
+25,25,Home & Living,Ergonomic Cushion,2,1499.0,2848.1
+26,26,Electronics,Noise-Canceling Headset,2,5173.85,8795.55
+27,27,Apparel,Running Sneakers,1,4023.85,4023.85
+28,28,Electronics,Noise-Canceling Headset,1,4499.0,4499.0
+29,29,Home & Living,Ceramic Desk Lamp,3,1953.85,5568.47
+30,30,Electronics,Wireless Mouse,1,1299.0,1299.0
+31,31,Home & Living,Minimalist Organizer,2,899.0,1798.0
+32,32,Home & Living,Ergonomic Cushion,1,1499.0,1274.15
+33,33,Stationery & Books,Dual-Tip Pen Set,1,699.0,699.0
+34,34,Electronics,USB-C Hub,3,2528.85,6069.24
+35,35,Home & Living,Ergonomic Cushion,1,1499.0,1499.0
+36,36,Stationery & Books,Dual-Tip Pen Set,2,803.85,1607.7
+37,37,Home & Living,Minimalist Organizer,1,1033.85,930.46
+38,38,Electronics,Noise-Canceling Headset,1,5173.85,4915.16
+39,39,Electronics,Noise-Canceling Headset,1,4499.0,4049.1
+40,40,Electronics,Wireless Mouse,1,1493.85,1419.16
+41,41,Home & Living,Ergonomic Cushion,1,1499.0,1424.05
+42,42,Apparel,Linen Tote,1,799.0,799.0
+43,43,Apparel,Running Sneakers,1,3499.0,3324.05
+44,44,Home & Living,Ergonomic Cushion,2,1499.0,2998.0
+45,45,Home & Living,Ergonomic Cushion,1,1499.0,1199.2
+46,46,Home & Living,Minimalist Organizer,1,899.0,809.1
+47,47,Apparel,Cotton Jacket,1,3218.85,3218.85
+48,48,Home & Living,Minimalist Organizer,2,899.0,1708.1
+49,49,Electronics,USB-C Hub,1,2528.85,2275.97
+50,50,Electronics,Wireless Mouse,2,1299.0,2338.2
+51,51,Apparel,Running Sneakers,2,4023.85,8047.7
+52,52,Stationery & Books,Dual-Tip Pen Set,1,699.0,629.1
+53,53,Home & Living,Ceramic Desk Lamp,2,1953.85,3907.7
+54,54,Electronics,Noise-Canceling Headset,1,5173.85,5173.85
+55,55,Stationery & Books,Analytics Handbook,1,999.0,999.0
+56,56,Apparel,Running Sneakers,1,3499.0,3499.0
+57,57,Home & Living,Minimalist Organizer,1,899.0,899.0
+58,58,Electronics,Noise-Canceling Headset,1,4499.0,4274.05
+59,59,Home & Living,Ceramic Desk Lamp,1,1699.0,1614.05
+60,60,Electronics,Noise-Canceling Headset,1,5173.85,4656.47
+61,61,Electronics,USB-C Hub,1,2199.0,1869.15
+62,62,Stationery & Books,Analytics Handbook,2,999.0,1898.1
+63,63,Apparel,Running Sneakers,1,3499.0,3149.1
+64,64,Electronics,USB-C Hub,1,2199.0,2199.0
+65,65,Electronics,Noise-Canceling Headset,1,4499.0,4049.1
+66,66,Apparel,Cotton Jacket,3,2799.0,7137.45
+67,67,Electronics,USB-C Hub,3,2199.0,6597.0
+68,68,Stationery & Books,Dual-Tip Pen Set,1,803.85,683.27
+69,69,Electronics,Wireless Mouse,2,1493.85,2987.7
+70,70,Electronics,Noise-Canceling Headset,2,4499.0,8098.2
+71,71,Apparel,Cotton Jacket,1,3218.85,2575.08
+72,72,Stationery & Books,Dual-Tip Pen Set,1,699.0,629.1
+73,73,Electronics,Mechanical Keyboard,2,4483.85,8967.7
+74,74,Electronics,Noise-Canceling Headset,1,4499.0,4049.1
+75,75,Stationery & Books,Dual-Tip Pen Set,1,803.85,723.47
+76,76,Electronics,USB-C Hub,1,2528.85,2149.52
+77,77,Apparel,Cotton Jacket,1,3218.85,3057.91
+78,78,Electronics,Wireless Mouse,1,1493.85,1344.46
+79,79,Apparel,Running Sneakers,1,3499.0,3499.0
+80,80,Home & Living,Ergonomic Cushion,2,1499.0,2848.1
+81,81,Electronics,Mechanical Keyboard,1,4483.85,4035.47
+82,82,Apparel,Cotton Jacket,1,2799.0,2659.05
+83,83,Electronics,USB-C Hub,2,2199.0,3958.2
+84,84,Apparel,Linen Tote,1,799.0,799.0
+85,85,Electronics,Wireless Mouse,1,1493.85,1269.77
+86,86,Stationery & Books,Hardcover Dot Journal,1,631.35,631.35
+87,87,Electronics,Wireless Mouse,1,1299.0,1234.05
+88,88,Home & Living,Ceramic Desk Lamp,3,1953.85,5568.47
+89,89,Electronics,USB-C Hub,3,2528.85,7586.55
+90,90,Electronics,USB-C Hub,1,2528.85,2402.41
+91,91,Electronics,Mechanical Keyboard,1,3899.0,3509.1
+92,92,Apparel,Linen Tote,1,799.0,719.1
+93,93,Electronics,Mechanical Keyboard,1,3899.0,3899.0
+94,94,Electronics,Mechanical Keyboard,1,4483.85,3811.27
+95,95,Stationery & Books,Hardcover Dot Journal,1,549.0,494.1
+96,96,Stationery & Books,Analytics Handbook,3,999.0,2847.15
+97,97,Home & Living,Minimalist Organizer,1,899.0,899.0
+98,98,Electronics,Wireless Mouse,1,1299.0,1169.1
+99,99,Electronics,Mechanical Keyboard,3,3899.0,9942.45
+100,100,Electronics,USB-C Hub,1,2199.0,2199.0
+101,101,Stationery & Books,Analytics Handbook,2,1148.85,2297.7
+102,102,Electronics,USB-C Hub,1,2199.0,2199.0
+103,103,Electronics,Mechanical Keyboard,1,4483.85,4483.85
+104,104,Electronics,Mechanical Keyboard,2,3899.0,7798.0
+105,105,Home & Living,Minimalist Organizer,1,1033.85,930.46
+106,106,Electronics,Wireless Mouse,1,1493.85,1419.16
+107,107,Electronics,Mechanical Keyboard,2,4483.85,8519.32
+108,108,Home & Living,Minimalist Organizer,1,1033.85,878.77
+109,109,Stationery & Books,Dual-Tip Pen Set,1,699.0,664.05
+110,110,Apparel,Cotton Jacket,1,2799.0,2659.05
+111,111,Apparel,Cotton Jacket,2,2799.0,5598.0
+112,112,Electronics,Wireless Mouse,1,1493.85,1344.46
+113,113,Electronics,Wireless Mouse,1,1299.0,1104.15
+114,114,Stationery & Books,Analytics Handbook,3,1148.85,3274.22
+115,115,Electronics,USB-C Hub,1,2199.0,1869.15
+116,116,Electronics,Wireless Mouse,1,1299.0,1299.0
+117,117,Electronics,Mechanical Keyboard,3,3899.0,9942.45
+118,118,Apparel,Running Sneakers,1,4023.85,3621.47
+119,119,Apparel,Cotton Jacket,1,2799.0,2799.0
+120,120,Home & Living,Ceramic Desk Lamp,1,1699.0,1699.0
+121,121,Apparel,Cotton Jacket,2,3218.85,6437.7
+122,122,Electronics,Mechanical Keyboard,1,3899.0,3509.1
+123,123,Electronics,Mechanical Keyboard,1,3899.0,3119.2
+124,124,Stationery & Books,Dual-Tip Pen Set,2,699.0,1398.0
+125,125,Home & Living,Minimalist Organizer,2,899.0,1528.3
+126,126,Stationery & Books,Dual-Tip Pen Set,1,699.0,699.0
+127,127,Electronics,Wireless Mouse,1,1299.0,1104.15
+128,128,Electronics,Wireless Mouse,2,1299.0,2468.1
+129,129,Electronics,Noise-Canceling Headset,1,4499.0,4499.0
+130,130,Apparel,Running Sneakers,1,3499.0,3324.05
+131,131,Stationery & Books,Dual-Tip Pen Set,1,699.0,664.05
+132,132,Apparel,Linen Tote,1,799.0,799.0
+133,133,Electronics,USB-C Hub,3,2199.0,6597.0
+134,134,Apparel,Linen Tote,2,799.0,1358.3
+135,135,Electronics,USB-C Hub,1,2528.85,2528.85
+136,136,Electronics,USB-C Hub,1,2199.0,1759.2
+137,137,Electronics,USB-C Hub,1,2528.85,2528.85
+138,138,Apparel,Running Sneakers,2,3499.0,5598.4
+139,139,Home & Living,Minimalist Organizer,1,1033.85,930.46
+140,140,Electronics,Mechanical Keyboard,3,3899.0,11697.0
+141,141,Electronics,USB-C Hub,1,2199.0,2199.0
+142,142,Apparel,Linen Tote,1,799.0,799.0
+143,143,Stationery & Books,Dual-Tip Pen Set,2,699.0,1328.1
+144,144,Apparel,Cotton Jacket,1,3218.85,3057.91
+145,145,Home & Living,Minimalist Organizer,3,899.0,2697.0
+146,146,Electronics,Wireless Mouse,1,1299.0,1104.15
+147,147,Electronics,Mechanical Keyboard,2,3899.0,7018.2
+148,148,Stationery & Books,Hardcover Dot Journal,3,631.35,1894.05
+149,149,Home & Living,Minimalist Organizer,1,1033.85,878.77
+150,150,Apparel,Running Sneakers,1,4023.85,3822.66
+151,151,Apparel,Running Sneakers,1,4023.85,3621.47
+152,152,Apparel,Cotton Jacket,1,2799.0,2799.0
+153,153,Apparel,Running Sneakers,1,4023.85,3420.27
+154,154,Electronics,Wireless Mouse,1,1299.0,1169.1
+155,155,Electronics,Noise-Canceling Headset,1,4499.0,4049.1
+156,156,Apparel,Cotton Jacket,1,3218.85,3057.91
+157,157,Apparel,Running Sneakers,1,3499.0,3499.0
+158,158,Apparel,Cotton Jacket,1,2799.0,2659.05
+159,159,Home & Living,Ceramic Desk Lamp,1,1699.0,1699.0
+160,160,Apparel,Cotton Jacket,1,3218.85,2736.02
+161,161,Home & Living,Ergonomic Cushion,2,1499.0,2998.0
+162,162,Home & Living,Ceramic Desk Lamp,1,1699.0,1699.0
+163,163,Electronics,Wireless Mouse,1,1299.0,1299.0
+164,164,Home & Living,Ceramic Desk Lamp,3,1699.0,5097.0
+165,165,Home & Living,Minimalist Organizer,1,1033.85,1033.85
+166,166,Electronics,Wireless Mouse,1,1299.0,1234.05
+167,167,Apparel,Cotton Jacket,1,3218.85,2575.08
+168,168,Electronics,USB-C Hub,1,2199.0,2199.0
+169,169,Electronics,USB-C Hub,1,2528.85,2528.85
+170,170,Home & Living,Minimalist Organizer,2,1033.85,2067.7
+171,171,Electronics,Wireless Mouse,1,1299.0,1234.05
+172,172,Apparel,Running Sneakers,1,3499.0,2974.15
+173,173,Home & Living,Minimalist Organizer,2,899.0,1618.2
+174,174,Home & Living,Ceramic Desk Lamp,1,1699.0,1699.0
+175,175,Electronics,Noise-Canceling Headset,2,4499.0,8998.0
+176,176,Apparel,Linen Tote,1,799.0,719.1
+177,177,Home & Living,Minimalist Organizer,1,899.0,899.0
+178,178,Stationery & Books,Dual-Tip Pen Set,2,699.0,1328.1
+179,179,Electronics,USB-C Hub,1,2528.85,2275.97
+180,180,Electronics,USB-C Hub,1,2528.85,2275.97
+181,181,Electronics,Noise-Canceling Headset,3,4499.0,13497.0
+182,182,Electronics,Wireless Mouse,2,1493.85,2987.7
+183,183,Home & Living,Ergonomic Cushion,1,1499.0,1499.0
+184,184,Home & Living,Minimalist Organizer,2,899.0,1618.2
+185,185,Home & Living,Ergonomic Cushion,1,1723.85,1637.66
+186,186,Stationery & Books,Analytics Handbook,1,1148.85,1148.85
+187,187,Home & Living,Ergonomic Cushion,1,1499.0,1349.1
+188,188,Home & Living,Ceramic Desk Lamp,1,1699.0,1614.05
+189,189,Electronics,Noise-Canceling Headset,1,4499.0,4499.0
+190,190,Home & Living,Ergonomic Cushion,1,1723.85,1723.85
+191,191,Home & Living,Ceramic Desk Lamp,3,1699.0,4587.3
+192,192,Electronics,USB-C Hub,1,2199.0,2199.0
+193,193,Home & Living,Ergonomic Cushion,2,1499.0,2848.1
+194,194,Home & Living,Ergonomic Cushion,1,1499.0,1424.05
+195,195,Stationery & Books,Hardcover Dot Journal,1,549.0,521.55
+196,196,Electronics,Noise-Canceling Headset,1,4499.0,4499.0
+197,197,Electronics,Mechanical Keyboard,1,3899.0,3899.0
+198,198,Home & Living,Ergonomic Cushion,1,1499.0,1199.2
+199,199,Home & Living,Ceramic Desk Lamp,2,1699.0,3398.0
+200,200,Home & Living,Minimalist Organizer,2,899.0,1438.4
+201,201,Electronics,Noise-Canceling Headset,1,4499.0,4499.0
+202,202,Apparel,Linen Tote,1,799.0,759.05
+203,203,Stationery & Books,Analytics Handbook,1,999.0,999.0
+204,204,Apparel,Running Sneakers,1,4023.85,4023.85
+205,205,Stationery & Books,Hardcover Dot Journal,1,631.35,568.22
+206,206,Electronics,Wireless Mouse,1,1299.0,1234.05
+207,207,Electronics,Mechanical Keyboard,1,4483.85,4035.47
+208,208,Electronics,Noise-Canceling Headset,1,5173.85,5173.85
+209,209,Electronics,Mechanical Keyboard,2,3899.0,7798.0
+210,210,Electronics,Wireless Mouse,1,1299.0,1234.05
+211,211,Electronics,USB-C Hub,1,2528.85,2528.85
+212,212,Apparel,Running Sneakers,1,3499.0,2974.15
+213,213,Electronics,USB-C Hub,1,2199.0,2199.0
+214,214,Electronics,Wireless Mouse,1,1299.0,1104.15
+215,215,Electronics,USB-C Hub,1,2199.0,1869.15
+216,216,Home & Living,Ceramic Desk Lamp,3,1699.0,4077.6
+217,217,Apparel,Running Sneakers,2,3499.0,6298.2
+218,218,Stationery & Books,Analytics Handbook,3,999.0,2697.3
+219,219,Electronics,Noise-Canceling Headset,3,4499.0,13497.0
+220,220,Home & Living,Ceramic Desk Lamp,2,1953.85,3516.93
+221,221,Apparel,Cotton Jacket,2,3218.85,6437.7
+222,222,Home & Living,Ergonomic Cushion,1,1499.0,1499.0
+223,223,Apparel,Running Sneakers,2,3499.0,5948.3
+224,224,Electronics,Mechanical Keyboard,1,3899.0,3899.0
+225,225,Home & Living,Minimalist Organizer,1,899.0,854.05
+226,226,Apparel,Linen Tote,1,918.85,826.97
+227,227,Electronics,USB-C Hub,1,2199.0,2199.0
+228,228,Apparel,Running Sneakers,1,4023.85,3822.66
+229,229,Stationery & Books,Hardcover Dot Journal,2,631.35,1199.57
+230,230,Apparel,Cotton Jacket,1,2799.0,2379.15
+231,231,Electronics,USB-C Hub,1,2528.85,2528.85
+232,232,Home & Living,Ceramic Desk Lamp,1,1953.85,1953.85
+233,233,Stationery & Books,Analytics Handbook,1,1148.85,1091.41
+234,234,Stationery & Books,Dual-Tip Pen Set,1,803.85,723.47
+235,235,Electronics,Wireless Mouse,1,1299.0,1299.0
+236,236,Electronics,USB-C Hub,1,2528.85,2528.85
+237,237,Electronics,Wireless Mouse,1,1299.0,1169.1
+238,238,Electronics,USB-C Hub,2,2199.0,3518.4
+239,239,Home & Living,Ergonomic Cushion,1,1723.85,1465.27
+240,240,Apparel,Running Sneakers,1,4023.85,3621.47
+241,241,Electronics,Mechanical Keyboard,2,3899.0,7798.0
+242,242,Electronics,Wireless Mouse,1,1299.0,1169.1
+243,243,Apparel,Linen Tote,1,918.85,872.91
+244,244,Home & Living,Minimalist Organizer,1,899.0,899.0
+245,245,Apparel,Linen Tote,1,799.0,719.1
+246,246,Electronics,Noise-Canceling Headset,1,4499.0,4049.1
+247,247,Electronics,Mechanical Keyboard,1,4483.85,3587.08
+248,248,Electronics,Noise-Canceling Headset,2,4499.0,8548.1
+249,249,Home & Living,Ergonomic Cushion,1,1723.85,1723.85
+250,250,Stationery & Books,Dual-Tip Pen Set,2,699.0,1398.0
+251,251,Stationery & Books,Analytics Handbook,1,999.0,949.05
+252,252,Stationery & Books,Dual-Tip Pen Set,1,699.0,699.0
+253,253,Stationery & Books,Dual-Tip Pen Set,2,699.0,1188.3
+254,254,Stationery & Books,Hardcover Dot Journal,1,549.0,521.55
+255,255,Home & Living,Minimalist Organizer,1,899.0,809.1
+256,256,Apparel,Cotton Jacket,1,2799.0,2659.05
+257,257,Home & Living,Ceramic Desk Lamp,1,1953.85,1758.46
+258,258,Apparel,Cotton Jacket,2,2799.0,5318.1
+259,259,Apparel,Running Sneakers,1,4023.85,3420.27
+260,260,Electronics,Noise-Canceling Headset,1,5173.85,5173.85
+261,261,Electronics,Noise-Canceling Headset,1,5173.85,5173.85
+262,262,Electronics,Wireless Mouse,1,1493.85,1493.85
+263,263,Home & Living,Minimalist Organizer,1,899.0,854.05
+264,264,Electronics,Mechanical Keyboard,2,3899.0,7798.0
+265,265,Apparel,Linen Tote,2,799.0,1358.3
+266,266,Stationery & Books,Analytics Handbook,2,1148.85,1953.04
+267,267,Apparel,Linen Tote,3,918.85,2343.07
+268,268,Electronics,Noise-Canceling Headset,1,4499.0,4499.0
+269,269,Electronics,Noise-Canceling Headset,3,5173.85,14745.47
+270,270,Home & Living,Ergonomic Cushion,1,1499.0,1349.1
+271,271,Home & Living,Minimalist Organizer,2,899.0,1798.0
+272,272,Electronics,USB-C Hub,1,2199.0,1759.2
+273,273,Electronics,Wireless Mouse,1,1299.0,1299.0
+274,274,Home & Living,Ergonomic Cushion,1,1499.0,1499.0
+275,275,Home & Living,Ceramic Desk Lamp,2,1953.85,3907.7
+276,276,Apparel,Running Sneakers,2,3499.0,6998.0
+277,277,Home & Living,Minimalist Organizer,1,1033.85,1033.85
+278,278,Electronics,Noise-Canceling Headset,1,4499.0,4499.0
+279,279,Apparel,Linen Tote,1,799.0,679.15
+280,280,Home & Living,Ceramic Desk Lamp,1,1699.0,1699.0
+281,281,Apparel,Linen Tote,3,799.0,2277.15
+282,282,Stationery & Books,Dual-Tip Pen Set,1,803.85,803.85
+283,283,Electronics,USB-C Hub,3,2199.0,6267.15
+284,284,Electronics,Mechanical Keyboard,2,3899.0,7798.0
+285,285,Electronics,Noise-Canceling Headset,1,5173.85,5173.85
+286,286,Home & Living,Ergonomic Cushion,2,1499.0,2998.0
+287,287,Apparel,Running Sneakers,1,4023.85,3822.66
+288,288,Stationery & Books,Dual-Tip Pen Set,1,699.0,629.1
+289,289,Stationery & Books,Hardcover Dot Journal,1,631.35,599.78
+290,290,Home & Living,Ergonomic Cushion,1,1499.0,1349.1
+291,291,Home & Living,Ceramic Desk Lamp,1,1699.0,1614.05
+292,292,Electronics,Wireless Mouse,1,1299.0,1234.05
+293,293,Apparel,Linen Tote,1,918.85,918.85
+294,294,Electronics,USB-C Hub,1,2199.0,2199.0
+295,295,Stationery & Books,Dual-Tip Pen Set,1,699.0,629.1
+296,296,Electronics,Mechanical Keyboard,1,4483.85,4035.47
+297,297,Apparel,Cotton Jacket,1,2799.0,2659.05
+298,298,Apparel,Cotton Jacket,1,2799.0,2519.1
+299,299,Electronics,Mechanical Keyboard,1,3899.0,3899.0
+300,300,Home & Living,Minimalist Organizer,1,899.0,899.0
+301,301,Apparel,Cotton Jacket,1,3218.85,2896.97
+302,302,Electronics,Noise-Canceling Headset,1,5173.85,4656.47
+303,303,Apparel,Cotton Jacket,1,3218.85,2896.97
+304,304,Electronics,Mechanical Keyboard,3,3899.0,9942.45
+305,305,Apparel,Cotton Jacket,1,2799.0,2799.0
+306,306,Electronics,Noise-Canceling Headset,1,5173.85,5173.85
+307,307,Electronics,USB-C Hub,1,2528.85,2528.85
+308,308,Home & Living,Ceramic Desk Lamp,1,1953.85,1856.16
+309,309,Stationery & Books,Dual-Tip Pen Set,1,803.85,763.66
+310,310,Electronics,Noise-Canceling Headset,3,5173.85,15521.55
+311,311,Home & Living,Minimalist Organizer,2,899.0,1798.0
+312,312,Apparel,Cotton Jacket,1,2799.0,2799.0
+313,313,Electronics,Mechanical Keyboard,1,4483.85,3811.27
+314,314,Apparel,Running Sneakers,1,3499.0,3149.1
+315,315,Home & Living,Ceramic Desk Lamp,2,1953.85,3321.54
+316,316,Stationery & Books,Dual-Tip Pen Set,1,699.0,699.0
+317,317,Electronics,Noise-Canceling Headset,1,5173.85,4915.16
+318,318,Home & Living,Ceramic Desk Lamp,1,1699.0,1359.2
+319,319,Home & Living,Minimalist Organizer,1,899.0,764.15
+320,320,Stationery & Books,Analytics Handbook,1,999.0,849.15
+321,321,Electronics,Noise-Canceling Headset,1,4499.0,4499.0
+322,322,Electronics,Wireless Mouse,2,1493.85,2838.31
+323,323,Apparel,Running Sneakers,1,3499.0,3499.0
+324,324,Home & Living,Ceramic Desk Lamp,1,1699.0,1699.0
+325,325,Home & Living,Ergonomic Cushion,1,1499.0,1274.15
+326,326,Home & Living,Minimalist Organizer,1,899.0,809.1
+327,327,Electronics,Mechanical Keyboard,1,3899.0,3704.05
+328,328,Apparel,Cotton Jacket,2,2799.0,5318.1
+329,329,Stationery & Books,Analytics Handbook,3,1148.85,3101.89
+330,330,Electronics,Noise-Canceling Headset,3,4499.0,13497.0
+331,331,Home & Living,Ergonomic Cushion,1,1499.0,1499.0
+332,332,Stationery & Books,Analytics Handbook,2,999.0,1998.0
+333,333,Electronics,Noise-Canceling Headset,1,4499.0,4274.05
+334,334,Apparel,Linen Tote,3,918.85,2205.24
+335,335,Electronics,USB-C Hub,1,2199.0,2199.0
+336,336,Apparel,Linen Tote,1,799.0,759.05
+337,337,Electronics,USB-C Hub,1,2528.85,2149.52
+338,338,Electronics,Noise-Canceling Headset,1,5173.85,4915.16
+339,339,Stationery & Books,Analytics Handbook,1,999.0,849.15
+340,340,Apparel,Cotton Jacket,1,2799.0,2659.05
+341,341,Home & Living,Ceramic Desk Lamp,1,1699.0,1444.15
+342,342,Home & Living,Ceramic Desk Lamp,2,1699.0,2718.4
+343,343,Electronics,Noise-Canceling Headset,3,4499.0,13497.0
+344,344,Electronics,USB-C Hub,2,2199.0,3958.2
+345,345,Stationery & Books,Dual-Tip Pen Set,2,699.0,1398.0
+346,346,Electronics,Wireless Mouse,1,1299.0,1299.0
+347,347,Electronics,Wireless Mouse,1,1299.0,1169.1
+348,348,Apparel,Cotton Jacket,2,3218.85,6437.7
+349,349,Apparel,Cotton Jacket,1,2799.0,2519.1
+350,350,Electronics,Noise-Canceling Headset,2,4499.0,7198.4
+351,351,Apparel,Running Sneakers,1,3499.0,3149.1
+352,352,Stationery & Books,Dual-Tip Pen Set,1,699.0,699.0
+353,353,Stationery & Books,Hardcover Dot Journal,1,631.35,599.78
+354,354,Stationery & Books,Analytics Handbook,1,999.0,899.1
+355,355,Apparel,Cotton Jacket,1,2799.0,2799.0
+356,356,Stationery & Books,Hardcover Dot Journal,1,549.0,494.1
+357,357,Apparel,Linen Tote,1,799.0,799.0
+358,358,Apparel,Running Sneakers,1,3499.0,3499.0
+359,359,Stationery & Books,Hardcover Dot Journal,1,549.0,466.65
+360,360,Apparel,Running Sneakers,1,3499.0,3499.0
+361,361,Home & Living,Ceramic Desk Lamp,1,1953.85,1563.08
+362,362,Stationery & Books,Hardcover Dot Journal,1,631.35,599.78
+363,363,Electronics,Mechanical Keyboard,1,4483.85,4035.47
+364,364,Apparel,Linen Tote,1,799.0,719.1
+365,365,Electronics,Noise-Canceling Headset,1,5173.85,4915.16
+366,366,Apparel,Running Sneakers,1,3499.0,3324.05
+367,367,Stationery & Books,Dual-Tip Pen Set,1,699.0,559.2
+368,368,Apparel,Cotton Jacket,1,2799.0,2519.1
+369,369,Home & Living,Minimalist Organizer,1,1033.85,1033.85
+370,370,Home & Living,Minimalist Organizer,1,899.0,899.0
+371,371,Apparel,Linen Tote,1,918.85,918.85
+372,372,Stationery & Books,Hardcover Dot Journal,2,549.0,1098.0
+373,373,Home & Living,Ceramic Desk Lamp,1,1699.0,1699.0
+374,374,Electronics,USB-C Hub,1,2199.0,2089.05
+375,375,Electronics,Mechanical Keyboard,3,3899.0,11697.0
+376,376,Stationery & Books,Hardcover Dot Journal,1,549.0,549.0
+377,377,Apparel,Linen Tote,2,799.0,1438.2
+378,378,Electronics,Wireless Mouse,1,1299.0,1169.1
+379,379,Stationery & Books,Analytics Handbook,1,999.0,999.0
+380,380,Apparel,Running Sneakers,2,3499.0,6998.0
+381,381,Electronics,Noise-Canceling Headset,1,4499.0,3824.15
+382,382,Stationery & Books,Dual-Tip Pen Set,1,699.0,629.1
+383,383,Apparel,Cotton Jacket,1,2799.0,2659.05
+384,384,Home & Living,Minimalist Organizer,1,899.0,899.0
+385,385,Home & Living,Ergonomic Cushion,1,1499.0,1199.2
+386,386,Electronics,Noise-Canceling Headset,1,4499.0,4499.0
+387,387,Apparel,Cotton Jacket,1,2799.0,2659.05
+388,388,Home & Living,Minimalist Organizer,2,899.0,1618.2
+389,389,Apparel,Linen Tote,1,799.0,759.05
+390,390,Electronics,Mechanical Keyboard,1,4483.85,4259.66
+391,391,Apparel,Linen Tote,1,799.0,639.2
+392,392,Home & Living,Ceramic Desk Lamp,3,1953.85,5275.39
+393,393,Apparel,Running Sneakers,1,3499.0,3324.05
+394,394,Apparel,Cotton Jacket,2,3218.85,6115.81
+395,395,Apparel,Running Sneakers,2,4023.85,7645.31
+396,396,Electronics,Mechanical Keyboard,1,4483.85,3587.08
+397,397,Electronics,Noise-Canceling Headset,1,5173.85,4656.47
+398,398,Electronics,USB-C Hub,1,2199.0,2199.0
+399,399,Apparel,Running Sneakers,1,4023.85,3822.66
+400,400,Home & Living,Ceramic Desk Lamp,1,1953.85,1563.08
+401,401,Home & Living,Ceramic Desk Lamp,2,1699.0,3058.2
+402,402,Electronics,Mechanical Keyboard,1,3899.0,3899.0
+403,403,Stationery & Books,Analytics Handbook,2,999.0,1698.3
+404,404,Home & Living,Ceramic Desk Lamp,2,1699.0,3228.1
+405,405,Home & Living,Minimalist Organizer,2,1033.85,1654.16
+406,406,Electronics,Mechanical Keyboard,1,3899.0,3899.0
+407,407,Home & Living,Ergonomic Cushion,1,1499.0,1274.15
+408,408,Home & Living,Ceramic Desk Lamp,1,1699.0,1614.05
+409,409,Electronics,Wireless Mouse,1,1299.0,1169.1
+410,410,Apparel,Running Sneakers,1,4023.85,3621.47
+411,411,Apparel,Running Sneakers,1,4023.85,3420.27
+412,412,Apparel,Running Sneakers,1,3499.0,2974.15
+413,413,Electronics,Mechanical Keyboard,2,3899.0,7798.0
+414,414,Electronics,Mechanical Keyboard,1,3899.0,3899.0
+415,415,Home & Living,Ceramic Desk Lamp,1,1953.85,1758.46
+416,416,Apparel,Linen Tote,2,918.85,1837.7
+417,417,Home & Living,Ceramic Desk Lamp,1,1699.0,1699.0
+418,418,Electronics,Wireless Mouse,2,1299.0,2598.0
+419,419,Electronics,Wireless Mouse,1,1493.85,1493.85
+420,420,Stationery & Books,Analytics Handbook,3,1148.85,3446.55
+421,421,Home & Living,Ergonomic Cushion,3,1499.0,3822.45
+422,422,Home & Living,Ergonomic Cushion,1,1499.0,1274.15
+423,423,Electronics,USB-C Hub,2,2199.0,4178.1
+424,424,Apparel,Cotton Jacket,1,2799.0,2659.05
+425,425,Electronics,Noise-Canceling Headset,1,4499.0,4274.05
+426,426,Stationery & Books,Dual-Tip Pen Set,2,699.0,1258.2
+427,427,Home & Living,Minimalist Organizer,1,1033.85,1033.85
+428,428,Apparel,Linen Tote,3,799.0,2037.45
+429,429,Home & Living,Ergonomic Cushion,1,1499.0,1274.15
+430,430,Electronics,Noise-Canceling Headset,3,4499.0,13497.0
+431,431,Stationery & Books,Analytics Handbook,1,1148.85,1033.96
+432,432,Apparel,Linen Tote,1,799.0,799.0
+433,433,Home & Living,Ergonomic Cushion,2,1499.0,2998.0
+434,434,Electronics,Wireless Mouse,1,1299.0,1299.0
+435,435,Stationery & Books,Dual-Tip Pen Set,1,803.85,803.85
+436,436,Electronics,Wireless Mouse,1,1493.85,1493.85
+437,437,Home & Living,Minimalist Organizer,2,899.0,1618.2
+438,438,Electronics,Noise-Canceling Headset,2,4499.0,8998.0
+439,439,Apparel,Linen Tote,1,799.0,679.15
+440,440,Electronics,USB-C Hub,1,2528.85,2275.97
+441,441,Home & Living,Ceramic Desk Lamp,1,1699.0,1359.2
+442,442,Home & Living,Ergonomic Cushion,1,1499.0,1349.1
+443,443,Electronics,Noise-Canceling Headset,1,4499.0,4499.0
+444,444,Home & Living,Ceramic Desk Lamp,1,1953.85,1953.85
+445,445,Electronics,Wireless Mouse,2,1299.0,2468.1
+446,446,Electronics,Wireless Mouse,1,1299.0,1169.1
+447,447,Electronics,USB-C Hub,1,2199.0,2199.0
+448,448,Stationery & Books,Analytics Handbook,1,999.0,899.1
+449,449,Home & Living,Ergonomic Cushion,1,1499.0,1499.0
+450,450,Stationery & Books,Dual-Tip Pen Set,2,699.0,1398.0
+451,451,Apparel,Running Sneakers,1,3499.0,3149.1
+452,452,Home & Living,Ergonomic Cushion,2,1723.85,2758.16
+453,453,Electronics,Mechanical Keyboard,1,4483.85,4483.85
+454,454,Home & Living,Ergonomic Cushion,1,1499.0,1499.0
+455,455,Home & Living,Minimalist Organizer,1,1033.85,982.16
+456,456,Electronics,USB-C Hub,1,2199.0,2199.0
+457,457,Home & Living,Minimalist Organizer,2,899.0,1798.0
+458,458,Stationery & Books,Dual-Tip Pen Set,1,699.0,664.05
+459,459,Home & Living,Minimalist Organizer,2,899.0,1708.1
+460,460,Stationery & Books,Dual-Tip Pen Set,2,803.85,1446.93
+461,461,Electronics,Mechanical Keyboard,1,3899.0,3314.15
+462,462,Home & Living,Ceramic Desk Lamp,2,1699.0,3398.0
+463,463,Apparel,Linen Tote,1,918.85,826.97
+464,464,Stationery & Books,Hardcover Dot Journal,1,631.35,631.35
+465,465,Electronics,Noise-Canceling Headset,1,5173.85,4397.77
+466,466,Apparel,Linen Tote,2,799.0,1598.0
+467,467,Apparel,Linen Tote,1,799.0,799.0
+468,468,Electronics,USB-C Hub,1,2528.85,2402.41
+469,469,Apparel,Running Sneakers,2,4023.85,8047.7
+470,470,Electronics,Mechanical Keyboard,3,3899.0,11697.0
+471,471,Apparel,Cotton Jacket,1,3218.85,3218.85
+472,472,Stationery & Books,Dual-Tip Pen Set,1,803.85,723.47
+473,473,Apparel,Cotton Jacket,2,3218.85,6115.81
+474,474,Apparel,Cotton Jacket,1,2799.0,2799.0
+475,475,Electronics,USB-C Hub,3,2199.0,6267.15
+476,476,Electronics,Noise-Canceling Headset,1,4499.0,4499.0
+477,477,Home & Living,Ergonomic Cushion,2,1499.0,2848.1
+478,478,Home & Living,Ergonomic Cushion,2,1499.0,2848.1
+479,479,Stationery & Books,Dual-Tip Pen Set,1,699.0,629.1
+480,480,Electronics,Mechanical Keyboard,1,3899.0,3899.0
+481,481,Electronics,Noise-Canceling Headset,1,4499.0,4274.05
+482,482,Stationery & Books,Hardcover Dot Journal,1,631.35,631.35
+483,483,Apparel,Cotton Jacket,1,3218.85,3218.85
+484,484,Home & Living,Minimalist Organizer,3,899.0,2697.0
+485,485,Apparel,Cotton Jacket,1,2799.0,2799.0
+486,486,Home & Living,Ergonomic Cushion,2,1499.0,2848.1
+487,487,Stationery & Books,Dual-Tip Pen Set,1,699.0,664.05
+488,488,Electronics,Wireless Mouse,2,1299.0,2338.2
+489,489,Home & Living,Minimalist Organizer,2,1033.85,2067.7
+490,490,Electronics,Wireless Mouse,1,1299.0,1234.05
+491,491,Home & Living,Ceramic Desk Lamp,1,1699.0,1699.0
+492,492,Apparel,Linen Tote,1,918.85,826.97
+493,493,Stationery & Books,Dual-Tip Pen Set,1,699.0,559.2
+494,494,Home & Living,Ergonomic Cushion,1,1723.85,1723.85
+495,495,Electronics,Wireless Mouse,2,1493.85,2539.54
+496,496,Stationery & Books,Dual-Tip Pen Set,1,803.85,723.47
+497,497,Home & Living,Minimalist Organizer,1,899.0,719.2
+498,498,Electronics,Wireless Mouse,1,1299.0,1234.05
+499,499,Apparel,Running Sneakers,1,4023.85,3219.08
+500,500,Electronics,Mechanical Keyboard,1,3899.0,3509.1
+501,501,Electronics,Wireless Mouse,1,1299.0,1299.0
+502,502,Electronics,Noise-Canceling Headset,2,4499.0,8098.2
+503,503,Apparel,Linen Tote,2,918.85,1837.7
+504,504,Electronics,USB-C Hub,2,2199.0,3518.4
+505,505,Electronics,USB-C Hub,1,2199.0,1869.15
+506,506,Electronics,Noise-Canceling Headset,1,4499.0,4274.05
+507,507,Home & Living,Ceramic Desk Lamp,1,1953.85,1660.77
+508,508,Apparel,Running Sneakers,1,3499.0,3149.1
+509,509,Home & Living,Ceramic Desk Lamp,2,1699.0,3228.1
+510,510,Electronics,Mechanical Keyboard,2,3899.0,7798.0
+511,511,Apparel,Cotton Jacket,1,2799.0,2659.05
+512,512,Electronics,USB-C Hub,1,2199.0,2199.0
+513,513,Home & Living,Ceramic Desk Lamp,1,1953.85,1953.85
+514,514,Electronics,USB-C Hub,2,2199.0,3738.3
+515,515,Electronics,Mechanical Keyboard,1,3899.0,3509.1
+516,516,Stationery & Books,Hardcover Dot Journal,1,549.0,466.65
+517,517,Apparel,Linen Tote,1,799.0,799.0
+518,518,Electronics,Noise-Canceling Headset,1,4499.0,4499.0
+519,519,Apparel,Running Sneakers,1,3499.0,3499.0
+520,520,Stationery & Books,Dual-Tip Pen Set,1,699.0,699.0
+521,521,Electronics,Noise-Canceling Headset,1,4499.0,4274.05
+522,522,Home & Living,Minimalist Organizer,2,899.0,1708.1
+523,523,Apparel,Linen Tote,2,799.0,1438.2
+524,524,Electronics,Mechanical Keyboard,1,4483.85,4483.85
+525,525,Apparel,Running Sneakers,3,3499.0,9447.3
+526,526,Apparel,Linen Tote,1,799.0,799.0
+527,527,Stationery & Books,Hardcover Dot Journal,2,549.0,1043.1
+528,528,Apparel,Running Sneakers,2,4023.85,6840.55
+529,529,Stationery & Books,Analytics Handbook,1,1148.85,1148.85
+530,530,Home & Living,Ergonomic Cushion,2,1499.0,2848.1
+531,531,Apparel,Cotton Jacket,1,2799.0,2799.0
+532,532,Apparel,Linen Tote,2,918.85,1745.82
+533,533,Electronics,Noise-Canceling Headset,2,4499.0,8548.1
+534,534,Home & Living,Minimalist Organizer,1,899.0,764.15
+535,535,Home & Living,Ceramic Desk Lamp,1,1699.0,1699.0
+536,536,Apparel,Running Sneakers,1,3499.0,2799.2
+537,537,Stationery & Books,Hardcover Dot Journal,3,549.0,1564.65
+538,538,Apparel,Linen Tote,2,799.0,1518.1
+539,539,Home & Living,Ergonomic Cushion,1,1499.0,1499.0
+540,540,Home & Living,Ergonomic Cushion,2,1499.0,2698.2
+541,541,Electronics,Wireless Mouse,1,1299.0,1104.15
+542,542,Stationery & Books,Analytics Handbook,1,999.0,999.0
+543,543,Electronics,USB-C Hub,1,2528.85,2275.97
+544,544,Electronics,Noise-Canceling Headset,1,4499.0,4499.0
+545,545,Apparel,Cotton Jacket,2,2799.0,4758.3
+546,546,Electronics,Noise-Canceling Headset,3,4499.0,12147.3
+547,547,Home & Living,Ergonomic Cushion,1,1499.0,1274.15
+548,548,Home & Living,Ceramic Desk Lamp,1,1699.0,1699.0
+549,549,Stationery & Books,Hardcover Dot Journal,1,631.35,536.65
+550,550,Stationery & Books,Analytics Handbook,1,999.0,999.0
+551,551,Apparel,Linen Tote,2,918.85,1653.93
+552,552,Home & Living,Minimalist Organizer,2,899.0,1618.2
+553,553,Home & Living,Minimalist Organizer,1,1033.85,982.16
+554,554,Apparel,Cotton Jacket,1,2799.0,2799.0
+555,555,Electronics,Noise-Canceling Headset,1,4499.0,4274.05
+556,556,Stationery & Books,Analytics Handbook,1,999.0,949.05
+557,557,Electronics,Mechanical Keyboard,2,4483.85,8070.93
+558,558,Home & Living,Ergonomic Cushion,1,1499.0,1499.0
+559,559,Home & Living,Ceramic Desk Lamp,2,1953.85,3321.54
+560,560,Stationery & Books,Hardcover Dot Journal,1,631.35,599.78
+561,561,Apparel,Running Sneakers,2,3499.0,6998.0
+562,562,Home & Living,Minimalist Organizer,1,1033.85,1033.85
+563,563,Apparel,Linen Tote,1,799.0,799.0
+564,564,Home & Living,Ceramic Desk Lamp,1,1699.0,1699.0
+565,565,Apparel,Running Sneakers,1,3499.0,3149.1
+566,566,Electronics,Wireless Mouse,1,1299.0,1299.0
+567,567,Electronics,Mechanical Keyboard,1,4483.85,3811.27
+568,568,Apparel,Cotton Jacket,1,3218.85,3218.85
+569,569,Electronics,Noise-Canceling Headset,1,4499.0,4049.1
+570,570,Electronics,USB-C Hub,1,2199.0,1979.1
+571,571,Home & Living,Minimalist Organizer,2,1033.85,1757.54
+572,572,Apparel,Cotton Jacket,1,3218.85,3057.91
+573,573,Electronics,Noise-Canceling Headset,1,4499.0,4274.05
+574,574,Electronics,USB-C Hub,1,2199.0,2199.0
+575,575,Home & Living,Ergonomic Cushion,1,1723.85,1723.85
+576,576,Apparel,Linen Tote,1,799.0,759.05
+577,577,Electronics,Mechanical Keyboard,2,4483.85,8967.7
+578,578,Home & Living,Minimalist Organizer,1,1033.85,930.46
+579,579,Apparel,Running Sneakers,2,3499.0,6298.2
+580,580,Electronics,USB-C Hub,2,2528.85,4551.93
+581,581,Electronics,Wireless Mouse,2,1493.85,2838.31
+582,582,Home & Living,Minimalist Organizer,1,1033.85,1033.85
+583,583,Stationery & Books,Analytics Handbook,1,1148.85,1033.96
+584,584,Electronics,USB-C Hub,1,2199.0,1979.1
+585,585,Apparel,Cotton Jacket,1,3218.85,2896.97
+586,586,Electronics,USB-C Hub,1,2528.85,2528.85
+587,587,Electronics,Wireless Mouse,1,1299.0,1169.1
+588,588,Home & Living,Minimalist Organizer,1,1033.85,930.46
+589,589,Electronics,Noise-Canceling Headset,1,4499.0,3824.15
+590,590,Apparel,Running Sneakers,1,3499.0,3149.1
+591,591,Electronics,USB-C Hub,1,2199.0,2199.0
+592,592,Stationery & Books,Dual-Tip Pen Set,1,699.0,699.0
+593,593,Apparel,Linen Tote,1,799.0,759.05
+594,594,Apparel,Cotton Jacket,1,3218.85,3057.91
+595,595,Stationery & Books,Analytics Handbook,1,999.0,999.0
+596,596,Electronics,USB-C Hub,1,2199.0,1869.15
+597,597,Home & Living,Minimalist Organizer,1,899.0,764.15
+598,598,Stationery & Books,Analytics Handbook,1,999.0,899.1
+599,599,Electronics,USB-C Hub,1,2199.0,2089.05
+600,600,Home & Living,Ergonomic Cushion,3,1499.0,4497.0
+601,601,Apparel,Linen Tote,1,799.0,799.0
+602,602,Home & Living,Ergonomic Cushion,1,1499.0,1499.0
+603,603,Electronics,USB-C Hub,2,2199.0,3958.2
+604,604,Electronics,Mechanical Keyboard,2,3899.0,7408.1
+605,605,Home & Living,Ceramic Desk Lamp,2,1953.85,3907.7
+606,606,Stationery & Books,Analytics Handbook,1,999.0,999.0
+607,607,Apparel,Linen Tote,1,799.0,759.05
+608,608,Electronics,Mechanical Keyboard,3,4483.85,13451.55
+609,609,Apparel,Linen Tote,1,918.85,872.91
+610,610,Electronics,USB-C Hub,1,2199.0,1979.1
+611,611,Home & Living,Ceramic Desk Lamp,1,1953.85,1758.46
+612,612,Home & Living,Ergonomic Cushion,1,1723.85,1551.46
+613,613,Electronics,Wireless Mouse,2,1493.85,2838.31
+614,614,Stationery & Books,Analytics Handbook,1,999.0,899.1
+615,615,Home & Living,Minimalist Organizer,1,1033.85,878.77
+616,616,Electronics,Mechanical Keyboard,1,3899.0,3509.1
+617,617,Apparel,Cotton Jacket,1,2799.0,2659.05
+618,618,Electronics,Mechanical Keyboard,1,3899.0,3314.15
+619,619,Home & Living,Minimalist Organizer,1,1033.85,930.46
+620,620,Electronics,Noise-Canceling Headset,1,4499.0,4049.1
+621,621,Apparel,Cotton Jacket,1,2799.0,2659.05
+622,622,Electronics,Mechanical Keyboard,1,3899.0,3899.0
+623,623,Stationery & Books,Hardcover Dot Journal,2,549.0,933.3
+624,624,Apparel,Cotton Jacket,1,2799.0,2799.0
+625,625,Electronics,Mechanical Keyboard,1,4483.85,4483.85
+626,626,Stationery & Books,Hardcover Dot Journal,2,631.35,1199.57
+627,627,Home & Living,Ergonomic Cushion,2,1499.0,2548.3
+628,628,Electronics,USB-C Hub,3,2199.0,6597.0
+629,629,Stationery & Books,Hardcover Dot Journal,2,631.35,1199.57
+630,630,Apparel,Running Sneakers,1,4023.85,3822.66
+631,631,Home & Living,Ceramic Desk Lamp,1,1699.0,1529.1
+632,632,Apparel,Linen Tote,1,799.0,679.15
+633,633,Home & Living,Ceramic Desk Lamp,3,1699.0,4587.3
+634,634,Electronics,Noise-Canceling Headset,2,4499.0,8998.0
+635,635,Home & Living,Ergonomic Cushion,1,1499.0,1424.05
+636,636,Stationery & Books,Hardcover Dot Journal,2,631.35,1136.43
+637,637,Apparel,Running Sneakers,1,4023.85,4023.85
+638,638,Apparel,Cotton Jacket,1,2799.0,2379.15
+639,639,Electronics,Noise-Canceling Headset,1,5173.85,5173.85
+640,640,Home & Living,Ceramic Desk Lamp,1,1953.85,1953.85
+641,641,Electronics,USB-C Hub,2,2199.0,4398.0
+642,642,Home & Living,Minimalist Organizer,1,1033.85,1033.85
+643,643,Apparel,Running Sneakers,1,3499.0,2974.15
+644,644,Apparel,Linen Tote,1,918.85,826.97
+645,645,Home & Living,Ceramic Desk Lamp,2,1699.0,3228.1
+646,646,Electronics,Mechanical Keyboard,1,4483.85,4035.47
+647,647,Electronics,Noise-Canceling Headset,2,4499.0,8098.2
+648,648,Home & Living,Ceramic Desk Lamp,1,1699.0,1444.15
+649,649,Stationery & Books,Hardcover Dot Journal,1,549.0,521.55
+650,650,Electronics,Wireless Mouse,1,1299.0,1299.0
+651,651,Stationery & Books,Analytics Handbook,2,999.0,1898.1
+652,652,Electronics,USB-C Hub,1,2199.0,2199.0
+653,653,Electronics,USB-C Hub,2,2199.0,3958.2
+654,654,Apparel,Linen Tote,3,918.85,2756.55
+655,655,Electronics,Noise-Canceling Headset,2,4499.0,8998.0
+656,656,Stationery & Books,Dual-Tip Pen Set,2,699.0,1188.3
+657,657,Electronics,Noise-Canceling Headset,1,4499.0,4499.0
+658,658,Home & Living,Ceramic Desk Lamp,3,1699.0,4332.45
+659,659,Stationery & Books,Dual-Tip Pen Set,1,699.0,699.0
+660,660,Stationery & Books,Dual-Tip Pen Set,1,699.0,699.0
+661,661,Apparel,Cotton Jacket,2,3218.85,6115.81
+662,662,Electronics,Wireless Mouse,1,1299.0,1169.1
+663,663,Stationery & Books,Hardcover Dot Journal,1,549.0,521.55
+664,664,Apparel,Cotton Jacket,1,2799.0,2799.0
+665,665,Home & Living,Ceramic Desk Lamp,1,1699.0,1699.0
+666,666,Electronics,USB-C Hub,3,2199.0,5937.3
+667,667,Home & Living,Minimalist Organizer,1,899.0,899.0
+668,668,Stationery & Books,Hardcover Dot Journal,1,549.0,549.0
+669,669,Home & Living,Ergonomic Cushion,1,1499.0,1349.1
+670,670,Electronics,USB-C Hub,1,2199.0,1869.15
+671,671,Home & Living,Minimalist Organizer,1,1033.85,982.16
+672,672,Home & Living,Ergonomic Cushion,1,1499.0,1424.05
+673,673,Stationery & Books,Analytics Handbook,2,999.0,1798.2
+674,674,Apparel,Linen Tote,1,799.0,799.0
+675,675,Stationery & Books,Analytics Handbook,1,999.0,899.1
+676,676,Stationery & Books,Dual-Tip Pen Set,1,699.0,559.2
+677,677,Stationery & Books,Analytics Handbook,1,1148.85,1091.41
+678,678,Home & Living,Ceramic Desk Lamp,1,1699.0,1614.05
+679,679,Home & Living,Ergonomic Cushion,2,1723.85,2758.16
+680,680,Home & Living,Ceramic Desk Lamp,2,1699.0,3058.2
+681,681,Home & Living,Minimalist Organizer,1,1033.85,982.16
+682,682,Stationery & Books,Dual-Tip Pen Set,2,803.85,1286.16
+683,683,Home & Living,Ergonomic Cushion,2,1723.85,3102.93
+684,684,Home & Living,Minimalist Organizer,3,1033.85,2946.47
+685,685,Home & Living,Ergonomic Cushion,1,1499.0,1349.1
+686,686,Apparel,Cotton Jacket,3,2799.0,7557.3
+687,687,Stationery & Books,Analytics Handbook,1,999.0,799.2
+688,688,Electronics,Mechanical Keyboard,1,3899.0,3509.1
+689,689,Electronics,Noise-Canceling Headset,1,4499.0,4499.0
+690,690,Electronics,Noise-Canceling Headset,1,4499.0,4049.1
+691,691,Home & Living,Ergonomic Cushion,2,1499.0,2398.4
+692,692,Stationery & Books,Hardcover Dot Journal,1,631.35,631.35
+693,693,Home & Living,Minimalist Organizer,1,1033.85,1033.85
+694,694,Apparel,Cotton Jacket,2,2799.0,4758.3
+695,695,Apparel,Running Sneakers,1,3499.0,3324.05
+696,696,Home & Living,Ceramic Desk Lamp,2,1699.0,3398.0
+697,697,Home & Living,Minimalist Organizer,2,899.0,1528.3
+698,698,Electronics,Mechanical Keyboard,2,3899.0,7408.1
+699,699,Apparel,Running Sneakers,1,3499.0,3499.0
+700,700,Home & Living,Ceramic Desk Lamp,2,1699.0,3228.1
+701,701,Home & Living,Minimalist Organizer,1,899.0,809.1
+702,702,Home & Living,Minimalist Organizer,1,1033.85,930.46
+703,703,Electronics,Mechanical Keyboard,1,4483.85,4035.47
+704,704,Electronics,Wireless Mouse,1,1299.0,1104.15
+705,705,Home & Living,Minimalist Organizer,2,899.0,1528.3
+706,706,Electronics,Mechanical Keyboard,1,3899.0,3899.0
+707,707,Apparel,Linen Tote,2,918.85,1837.7
+708,708,Stationery & Books,Dual-Tip Pen Set,1,699.0,664.05
+709,709,Apparel,Cotton Jacket,1,3218.85,2736.02
+710,710,Home & Living,Ceramic Desk Lamp,3,1953.85,4689.24
+711,711,Home & Living,Ceramic Desk Lamp,2,1953.85,3516.93
+712,712,Stationery & Books,Analytics Handbook,1,1148.85,1148.85
+713,713,Electronics,USB-C Hub,1,2528.85,2149.52
+714,714,Electronics,Mechanical Keyboard,1,3899.0,3704.05
+715,715,Stationery & Books,Hardcover Dot Journal,2,631.35,1073.3
+716,716,Electronics,Mechanical Keyboard,1,4483.85,4035.47
+717,717,Stationery & Books,Hardcover Dot Journal,2,549.0,1098.0
+718,718,Stationery & Books,Analytics Handbook,1,999.0,999.0
+719,719,Electronics,Wireless Mouse,1,1493.85,1493.85
+720,720,Apparel,Linen Tote,1,918.85,735.08
+721,721,Stationery & Books,Dual-Tip Pen Set,3,803.85,2411.55
+722,722,Stationery & Books,Hardcover Dot Journal,2,549.0,988.2
+723,723,Stationery & Books,Dual-Tip Pen Set,1,699.0,594.15
+724,724,Apparel,Linen Tote,1,799.0,799.0
+725,725,Stationery & Books,Analytics Handbook,1,999.0,999.0
+726,726,Apparel,Cotton Jacket,2,2799.0,5598.0
+727,727,Apparel,Cotton Jacket,1,3218.85,3218.85
+728,728,Stationery & Books,Dual-Tip Pen Set,1,699.0,594.15
+729,729,Electronics,Mechanical Keyboard,1,3899.0,3899.0
+730,730,Apparel,Cotton Jacket,1,2799.0,2659.05
+731,731,Home & Living,Minimalist Organizer,2,1033.85,2067.7
+732,732,Home & Living,Ceramic Desk Lamp,1,1953.85,1563.08
+733,733,Electronics,Noise-Canceling Headset,1,4499.0,4274.05
+734,734,Electronics,USB-C Hub,3,2528.85,7586.55
+735,735,Apparel,Running Sneakers,1,3499.0,3499.0
+736,736,Electronics,USB-C Hub,2,2199.0,3518.4
+737,737,Electronics,Mechanical Keyboard,1,3899.0,3314.15
+738,738,Electronics,USB-C Hub,2,2199.0,4178.1
+739,739,Stationery & Books,Hardcover Dot Journal,1,549.0,549.0
+740,740,Apparel,Cotton Jacket,2,2799.0,5598.0
+741,741,Stationery & Books,Hardcover Dot Journal,3,631.35,1894.05
+742,742,Stationery & Books,Analytics Handbook,2,999.0,1998.0
+743,743,Apparel,Linen Tote,1,799.0,759.05
+744,744,Apparel,Linen Tote,3,918.85,2756.55
+745,745,Home & Living,Minimalist Organizer,1,899.0,899.0
+746,746,Home & Living,Ceramic Desk Lamp,2,1699.0,3228.1
+747,747,Apparel,Cotton Jacket,2,2799.0,5318.1
+748,748,Electronics,USB-C Hub,1,2528.85,2528.85
+749,749,Electronics,Noise-Canceling Headset,2,4499.0,8098.2
+750,750,Apparel,Linen Tote,1,918.85,918.85
+751,751,Electronics,Mechanical Keyboard,1,3899.0,3899.0
+752,752,Home & Living,Ergonomic Cushion,3,1499.0,4497.0
+753,753,Apparel,Linen Tote,1,799.0,719.1
+754,754,Apparel,Cotton Jacket,2,2799.0,5598.0
+755,755,Home & Living,Ergonomic Cushion,1,1499.0,1424.05
+756,756,Apparel,Cotton Jacket,3,2799.0,8397.0
+757,757,Electronics,Mechanical Keyboard,1,3899.0,3119.2
+758,758,Electronics,Wireless Mouse,1,1299.0,1299.0
+759,759,Stationery & Books,Hardcover Dot Journal,2,549.0,1098.0
+760,760,Electronics,Wireless Mouse,1,1493.85,1419.16
+761,761,Electronics,USB-C Hub,1,2199.0,1869.15
+762,762,Apparel,Running Sneakers,1,4023.85,3219.08
+763,763,Electronics,Noise-Canceling Headset,1,4499.0,3824.15
+764,764,Stationery & Books,Hardcover Dot Journal,3,549.0,1482.3
+765,765,Stationery & Books,Analytics Handbook,1,999.0,849.15
+766,766,Electronics,Noise-Canceling Headset,1,5173.85,4656.47
+767,767,Stationery & Books,Hardcover Dot Journal,1,549.0,466.65
+768,768,Apparel,Linen Tote,1,799.0,759.05
+769,769,Home & Living,Minimalist Organizer,1,899.0,899.0
+770,770,Home & Living,Minimalist Organizer,1,899.0,899.0
+771,771,Stationery & Books,Analytics Handbook,1,999.0,999.0
+772,772,Electronics,USB-C Hub,2,2199.0,3958.2
+773,773,Apparel,Linen Tote,1,799.0,719.1
+774,774,Electronics,USB-C Hub,1,2199.0,2199.0
+775,775,Apparel,Running Sneakers,3,3499.0,9972.15
+776,776,Apparel,Linen Tote,1,799.0,679.15
+777,777,Stationery & Books,Analytics Handbook,2,999.0,1898.1
+778,778,Apparel,Linen Tote,1,799.0,799.0
+779,779,Electronics,Wireless Mouse,1,1493.85,1419.16
+780,780,Apparel,Running Sneakers,1,3499.0,3324.05
+781,781,Electronics,Noise-Canceling Headset,1,4499.0,4499.0
+782,782,Electronics,Mechanical Keyboard,3,3899.0,11697.0
+783,783,Electronics,Wireless Mouse,1,1299.0,1299.0
+784,784,Apparel,Linen Tote,2,799.0,1518.1
+785,785,Home & Living,Ergonomic Cushion,1,1723.85,1637.66
+786,786,Apparel,Running Sneakers,3,4023.85,10260.82
+787,787,Home & Living,Ceramic Desk Lamp,1,1953.85,1953.85
+788,788,Apparel,Linen Tote,1,918.85,781.02
+789,789,Apparel,Running Sneakers,1,4023.85,4023.85
+790,790,Home & Living,Ceramic Desk Lamp,1,1699.0,1359.2
+791,791,Electronics,USB-C Hub,1,2528.85,2149.52
+792,792,Electronics,Wireless Mouse,1,1493.85,1344.46
+793,793,Apparel,Cotton Jacket,1,2799.0,2799.0
+794,794,Electronics,USB-C Hub,1,2528.85,2402.41
+795,795,Home & Living,Ceramic Desk Lamp,3,1699.0,4077.6
+796,796,Home & Living,Ceramic Desk Lamp,1,1699.0,1699.0
+797,797,Stationery & Books,Analytics Handbook,1,999.0,999.0
+798,798,Electronics,USB-C Hub,1,2199.0,2199.0
+799,799,Stationery & Books,Analytics Handbook,1,999.0,849.15
+800,800,Home & Living,Ergonomic Cushion,1,1499.0,1499.0
+801,801,Apparel,Linen Tote,1,918.85,918.85
+802,802,Stationery & Books,Dual-Tip Pen Set,1,803.85,803.85
+803,803,Apparel,Running Sneakers,2,3499.0,6998.0
+804,804,Stationery & Books,Hardcover Dot Journal,2,549.0,1098.0
+805,805,Stationery & Books,Hardcover Dot Journal,2,631.35,1073.3
+806,806,Apparel,Running Sneakers,1,3499.0,2799.2
+807,807,Apparel,Linen Tote,3,799.0,2157.3
+808,808,Electronics,Wireless Mouse,1,1299.0,1299.0
+809,809,Electronics,Noise-Canceling Headset,1,4499.0,4049.1
+810,810,Apparel,Running Sneakers,1,4023.85,3420.27
+811,811,Electronics,USB-C Hub,1,2528.85,2402.41
+812,812,Electronics,Mechanical Keyboard,2,4483.85,8967.7
+813,813,Home & Living,Ceramic Desk Lamp,1,1953.85,1856.16
+814,814,Home & Living,Ceramic Desk Lamp,2,1699.0,3058.2
+815,815,Apparel,Linen Tote,1,799.0,759.05
+816,816,Electronics,Noise-Canceling Headset,1,5173.85,4397.77
+817,817,Stationery & Books,Analytics Handbook,1,1148.85,919.08
+818,818,Electronics,Noise-Canceling Headset,1,4499.0,4499.0
+819,819,Electronics,Wireless Mouse,1,1299.0,1039.2
+820,820,Electronics,Noise-Canceling Headset,2,4499.0,8098.2
+821,821,Home & Living,Ergonomic Cushion,3,1499.0,3597.6
+822,822,Home & Living,Ceramic Desk Lamp,2,1953.85,3907.7
+823,823,Electronics,Wireless Mouse,1,1299.0,1234.05
+824,824,Apparel,Cotton Jacket,2,2799.0,5038.2
+825,825,Electronics,Wireless Mouse,3,1299.0,3702.15
+826,826,Apparel,Running Sneakers,1,3499.0,3149.1
+827,827,Apparel,Running Sneakers,2,3499.0,6298.2
+828,828,Apparel,Running Sneakers,2,3499.0,6648.1
+829,829,Home & Living,Minimalist Organizer,1,899.0,899.0
+830,830,Stationery & Books,Analytics Handbook,2,1148.85,2297.7
+831,831,Apparel,Cotton Jacket,1,3218.85,3218.85
+832,832,Stationery & Books,Dual-Tip Pen Set,1,699.0,629.1
+833,833,Electronics,Mechanical Keyboard,2,4483.85,8070.93
+834,834,Apparel,Cotton Jacket,2,3218.85,6437.7
+835,835,Stationery & Books,Hardcover Dot Journal,2,631.35,1262.7
+836,836,Electronics,Mechanical Keyboard,3,4483.85,13451.55
+837,837,Home & Living,Ceramic Desk Lamp,2,1953.85,3907.7
+838,838,Stationery & Books,Dual-Tip Pen Set,2,803.85,1446.93
+839,839,Home & Living,Ceramic Desk Lamp,3,1953.85,4689.24
+840,840,Home & Living,Ergonomic Cushion,1,1499.0,1499.0
+841,841,Electronics,Wireless Mouse,1,1493.85,1419.16
+842,842,Electronics,USB-C Hub,2,2528.85,4551.93
+843,843,Apparel,Linen Tote,1,799.0,719.1
+844,844,Home & Living,Ergonomic Cushion,1,1723.85,1723.85
+845,845,Apparel,Running Sneakers,1,3499.0,3324.05
+846,846,Electronics,Mechanical Keyboard,2,4483.85,8519.32
+847,847,Stationery & Books,Hardcover Dot Journal,2,549.0,988.2
+848,848,Electronics,USB-C Hub,1,2528.85,2275.97
+849,849,Electronics,Noise-Canceling Headset,1,4499.0,4499.0
+850,850,Stationery & Books,Hardcover Dot Journal,3,549.0,1482.3
+851,851,Apparel,Running Sneakers,1,3499.0,2974.15
+852,852,Home & Living,Minimalist Organizer,1,899.0,764.15
+853,853,Home & Living,Minimalist Organizer,1,899.0,854.05
+854,854,Home & Living,Minimalist Organizer,1,899.0,899.0
+855,855,Apparel,Linen Tote,2,918.85,1837.7
+856,856,Apparel,Linen Tote,1,799.0,799.0
+857,857,Electronics,Wireless Mouse,1,1299.0,1299.0
+858,858,Electronics,USB-C Hub,1,2199.0,2199.0
+859,859,Stationery & Books,Analytics Handbook,1,999.0,849.15
+860,860,Stationery & Books,Hardcover Dot Journal,1,631.35,599.78
+861,861,Stationery & Books,Analytics Handbook,1,999.0,899.1
+862,862,Apparel,Linen Tote,1,918.85,872.91
+863,863,Electronics,Wireless Mouse,1,1493.85,1195.08
+864,864,Stationery & Books,Analytics Handbook,1,999.0,999.0
+865,865,Electronics,Mechanical Keyboard,1,4483.85,3811.27
+866,866,Electronics,Mechanical Keyboard,1,3899.0,3314.15
+867,867,Electronics,Noise-Canceling Headset,1,4499.0,4274.05
+868,868,Home & Living,Minimalist Organizer,1,1033.85,982.16
+869,869,Home & Living,Ergonomic Cushion,3,1499.0,3597.6
+870,870,Apparel,Running Sneakers,1,3499.0,3324.05
+871,871,Home & Living,Ergonomic Cushion,1,1499.0,1499.0
+872,872,Apparel,Running Sneakers,1,4023.85,3420.27
+873,873,Home & Living,Ceramic Desk Lamp,1,1699.0,1614.05
+874,874,Electronics,Mechanical Keyboard,1,4483.85,4483.85
+875,875,Home & Living,Minimalist Organizer,1,899.0,854.05
+876,876,Apparel,Cotton Jacket,2,3218.85,6437.7
+877,877,Electronics,Wireless Mouse,1,1299.0,1299.0
+878,878,Apparel,Cotton Jacket,1,3218.85,3057.91
+879,879,Home & Living,Ceramic Desk Lamp,1,1699.0,1699.0
+880,880,Apparel,Cotton Jacket,1,2799.0,2659.05
+881,881,Apparel,Cotton Jacket,1,2799.0,2519.1
+882,882,Electronics,Wireless Mouse,1,1299.0,1169.1
+883,883,Apparel,Cotton Jacket,1,2799.0,2379.15
+884,884,Electronics,USB-C Hub,2,2199.0,4178.1
+885,885,Home & Living,Ergonomic Cushion,1,1723.85,1723.85
+886,886,Apparel,Cotton Jacket,2,2799.0,5598.0
+887,887,Home & Living,Ceramic Desk Lamp,2,1699.0,3058.2
+888,888,Stationery & Books,Hardcover Dot Journal,1,549.0,466.65
+889,889,Home & Living,Ergonomic Cushion,1,1723.85,1723.85
+890,890,Electronics,USB-C Hub,1,2199.0,2089.05
+891,891,Home & Living,Ergonomic Cushion,3,1499.0,4497.0
+892,892,Home & Living,Ergonomic Cushion,2,1499.0,2698.2
+893,893,Apparel,Cotton Jacket,1,3218.85,3218.85
+894,894,Home & Living,Ceramic Desk Lamp,1,1953.85,1660.77
+895,895,Apparel,Running Sneakers,1,3499.0,3499.0
+896,896,Home & Living,Ceramic Desk Lamp,3,1699.0,4842.15
+897,897,Home & Living,Minimalist Organizer,1,1033.85,930.46
+898,898,Apparel,Cotton Jacket,1,3218.85,3057.91
+899,899,Apparel,Linen Tote,2,799.0,1598.0
+900,900,Electronics,Mechanical Keyboard,1,4483.85,4483.85
+901,901,Apparel,Cotton Jacket,1,2799.0,2799.0
+902,902,Electronics,Noise-Canceling Headset,1,4499.0,4274.05
+903,903,Apparel,Running Sneakers,2,4023.85,8047.7
+904,904,Electronics,USB-C Hub,1,2199.0,2199.0
+905,905,Electronics,Noise-Canceling Headset,1,4499.0,4499.0
+906,906,Home & Living,Minimalist Organizer,1,899.0,899.0
+907,907,Home & Living,Ceramic Desk Lamp,1,1953.85,1660.77
+908,908,Apparel,Linen Tote,2,918.85,1837.7
+909,909,Electronics,Mechanical Keyboard,1,3899.0,3704.05
+910,910,Home & Living,Ergonomic Cushion,1,1723.85,1551.46
+911,911,Apparel,Running Sneakers,1,4023.85,3822.66
+912,912,Electronics,Mechanical Keyboard,1,3899.0,3314.15
+913,913,Stationery & Books,Dual-Tip Pen Set,1,699.0,664.05
+914,914,Home & Living,Ceramic Desk Lamp,1,1699.0,1614.05
+915,915,Electronics,Wireless Mouse,1,1493.85,1493.85
+916,916,Apparel,Cotton Jacket,2,2799.0,5038.2
+917,917,Stationery & Books,Dual-Tip Pen Set,3,803.85,2411.55
+918,918,Stationery & Books,Analytics Handbook,1,1148.85,1091.41
+919,919,Home & Living,Minimalist Organizer,1,899.0,854.05
+920,920,Electronics,USB-C Hub,1,2199.0,1759.2
+921,921,Home & Living,Ceramic Desk Lamp,1,1699.0,1614.05
+922,922,Electronics,Mechanical Keyboard,2,3899.0,7408.1
+923,923,Apparel,Linen Tote,1,918.85,918.85
+924,924,Apparel,Linen Tote,1,799.0,759.05
+925,925,Electronics,Wireless Mouse,1,1299.0,1104.15
+926,926,Stationery & Books,Hardcover Dot Journal,1,549.0,549.0
+927,927,Apparel,Cotton Jacket,1,2799.0,2519.1
+928,928,Electronics,USB-C Hub,2,2199.0,4398.0
+929,929,Electronics,USB-C Hub,2,2199.0,4398.0
+930,930,Home & Living,Ergonomic Cushion,1,1723.85,1551.46
+931,931,Home & Living,Ceramic Desk Lamp,1,1699.0,1529.1
+932,932,Electronics,Noise-Canceling Headset,2,4499.0,8098.2
+933,933,Electronics,Mechanical Keyboard,2,4483.85,8070.93
+934,934,Apparel,Running Sneakers,1,3499.0,3499.0
+935,935,Apparel,Cotton Jacket,1,2799.0,2799.0
+936,936,Apparel,Cotton Jacket,1,3218.85,3057.91
+937,937,Stationery & Books,Dual-Tip Pen Set,1,803.85,683.27
+938,938,Home & Living,Minimalist Organizer,1,899.0,899.0
+939,939,Home & Living,Ceramic Desk Lamp,1,1699.0,1699.0
+940,940,Home & Living,Ceramic Desk Lamp,1,1953.85,1563.08
+941,941,Home & Living,Ceramic Desk Lamp,1,1699.0,1614.05
+942,942,Electronics,Mechanical Keyboard,1,4483.85,4483.85
+943,943,Stationery & Books,Analytics Handbook,1,1148.85,1033.96
+944,944,Home & Living,Minimalist Organizer,1,899.0,719.2
+945,945,Electronics,Mechanical Keyboard,1,4483.85,4259.66
+946,946,Electronics,Wireless Mouse,2,1299.0,2598.0
+947,947,Home & Living,Ceramic Desk Lamp,1,1699.0,1699.0
+948,948,Stationery & Books,Hardcover Dot Journal,3,549.0,1647.0
+949,949,Electronics,USB-C Hub,2,2199.0,3738.3
+950,950,Electronics,USB-C Hub,1,2199.0,1979.1
+951,951,Apparel,Cotton Jacket,1,2799.0,2519.1
+952,952,Electronics,Noise-Canceling Headset,2,4499.0,8098.2
+953,953,Electronics,Wireless Mouse,1,1493.85,1493.85
+954,954,Electronics,Noise-Canceling Headset,1,4499.0,4049.1
+955,955,Stationery & Books,Dual-Tip Pen Set,2,699.0,1398.0
+956,956,Apparel,Running Sneakers,2,3499.0,5948.3
+957,957,Apparel,Running Sneakers,1,3499.0,3499.0
+958,958,Electronics,Mechanical Keyboard,2,3899.0,7408.1
+959,959,Stationery & Books,Dual-Tip Pen Set,3,699.0,1887.3
+960,960,Apparel,Linen Tote,3,799.0,2397.0
+961,961,Home & Living,Ceramic Desk Lamp,1,1953.85,1953.85
+962,962,Home & Living,Ergonomic Cushion,1,1723.85,1723.85
+963,963,Home & Living,Ceramic Desk Lamp,2,1953.85,3712.31
+964,964,Stationery & Books,Dual-Tip Pen Set,1,699.0,594.15
+965,965,Electronics,Noise-Canceling Headset,2,4499.0,8998.0
+966,966,Apparel,Linen Tote,1,918.85,781.02
+967,967,Apparel,Running Sneakers,1,3499.0,3324.05
+968,968,Apparel,Cotton Jacket,1,2799.0,2799.0
+969,969,Electronics,Mechanical Keyboard,1,3899.0,3899.0
+970,970,Apparel,Linen Tote,1,799.0,639.2
+971,971,Apparel,Running Sneakers,1,3499.0,2799.2
+972,972,Apparel,Cotton Jacket,1,3218.85,3218.85
+973,973,Apparel,Linen Tote,1,799.0,799.0
+974,974,Electronics,Noise-Canceling Headset,2,4499.0,8098.2
+975,975,Electronics,USB-C Hub,1,2199.0,2199.0
+976,976,Electronics,Noise-Canceling Headset,1,4499.0,4499.0
+977,977,Apparel,Linen Tote,1,799.0,799.0
+978,978,Home & Living,Ergonomic Cushion,1,1499.0,1424.05
+979,979,Home & Living,Ceramic Desk Lamp,1,1699.0,1529.1
+980,980,Electronics,Noise-Canceling Headset,1,4499.0,4049.1
+981,981,Apparel,Running Sneakers,1,3499.0,3499.0
+982,982,Electronics,USB-C Hub,2,2199.0,4178.1
+983,983,Apparel,Running Sneakers,2,3499.0,6648.1
+984,984,Apparel,Running Sneakers,2,3499.0,5598.4
+985,985,Electronics,Mechanical Keyboard,1,3899.0,3704.05
+986,986,Apparel,Running Sneakers,1,3499.0,3149.1
+987,987,Stationery & Books,Hardcover Dot Journal,1,549.0,521.55
+988,988,Electronics,USB-C Hub,1,2199.0,1869.15
+989,989,Stationery & Books,Dual-Tip Pen Set,1,699.0,699.0
+990,990,Electronics,Noise-Canceling Headset,1,4499.0,4499.0
+991,991,Home & Living,Minimalist Organizer,2,1033.85,1757.54
+992,992,Electronics,Noise-Canceling Headset,1,5173.85,5173.85
+993,993,Home & Living,Minimalist Organizer,1,1033.85,878.77
+994,994,Home & Living,Ergonomic Cushion,1,1499.0,1349.1
+995,995,Electronics,Wireless Mouse,1,1299.0,1104.15
+996,996,Electronics,Mechanical Keyboard,1,3899.0,3899.0
+997,997,Electronics,USB-C Hub,2,2528.85,4804.81
+998,998,Electronics,Mechanical Keyboard,1,4483.85,4483.85
+999,999,Apparel,Cotton Jacket,3,3218.85,8208.07
+1000,1000,Electronics,USB-C Hub,1,2528.85,2402.41
+1001,1001,Home & Living,Ceramic Desk Lamp,1,1699.0,1699.0
+1002,1002,Electronics,Mechanical Keyboard,3,3899.0,9942.45
+1003,1003,Home & Living,Minimalist Organizer,2,899.0,1438.4
+1004,1004,Stationery & Books,Hardcover Dot Journal,1,549.0,549.0
+1005,1005,Electronics,Noise-Canceling Headset,1,5173.85,5173.85
+1006,1006,Electronics,Wireless Mouse,1,1493.85,1195.08
+1007,1007,Electronics,Mechanical Keyboard,1,3899.0,3509.1
+1008,1008,Apparel,Cotton Jacket,1,3218.85,3218.85
+1009,1009,Home & Living,Ceramic Desk Lamp,1,1953.85,1856.16
+1010,1010,Electronics,Noise-Canceling Headset,1,4499.0,4274.05
+1011,1011,Stationery & Books,Dual-Tip Pen Set,2,699.0,1398.0
+1012,1012,Electronics,Mechanical Keyboard,3,3899.0,11697.0
+1013,1013,Home & Living,Minimalist Organizer,2,1033.85,2067.7
+1014,1014,Apparel,Linen Tote,1,799.0,759.05
+1015,1015,Home & Living,Minimalist Organizer,2,899.0,1708.1
+1016,1016,Electronics,Noise-Canceling Headset,1,4499.0,3824.15
+1017,1017,Electronics,Wireless Mouse,2,1493.85,2987.7
+1018,1018,Apparel,Cotton Jacket,1,3218.85,3057.91
+1019,1019,Electronics,Wireless Mouse,3,1493.85,4481.55
+1020,1020,Home & Living,Ergonomic Cushion,1,1499.0,1424.05
+1021,1021,Apparel,Linen Tote,3,918.85,2756.55
+1022,1022,Electronics,Wireless Mouse,2,1299.0,2078.4
+1023,1023,Electronics,Mechanical Keyboard,1,3899.0,3899.0
+1024,1024,Home & Living,Ceramic Desk Lamp,1,1699.0,1699.0
+1025,1025,Home & Living,Ceramic Desk Lamp,2,1699.0,2718.4
+1026,1026,Electronics,Noise-Canceling Headset,2,4499.0,8998.0
+1027,1027,Electronics,USB-C Hub,3,2199.0,6597.0
+1028,1028,Electronics,Noise-Canceling Headset,1,4499.0,4049.1
+1029,1029,Home & Living,Ergonomic Cushion,2,1723.85,3102.93
+1030,1030,Electronics,USB-C Hub,1,2528.85,2528.85
+1031,1031,Electronics,Noise-Canceling Headset,1,5173.85,4656.47
+1032,1032,Electronics,USB-C Hub,1,2528.85,2402.41
+1033,1033,Electronics,Mechanical Keyboard,1,3899.0,3899.0
+1034,1034,Electronics,Mechanical Keyboard,1,4483.85,4483.85
+1035,1035,Electronics,Wireless Mouse,3,1299.0,3897.0
+1036,1036,Apparel,Running Sneakers,1,4023.85,3420.27
+1037,1037,Electronics,Noise-Canceling Headset,1,4499.0,4499.0
+1038,1038,Apparel,Linen Tote,1,799.0,799.0
+1039,1039,Home & Living,Minimalist Organizer,1,899.0,899.0
+1040,1040,Electronics,Noise-Canceling Headset,1,4499.0,3824.15
+1041,1041,Electronics,Mechanical Keyboard,1,4483.85,4483.85
+1042,1042,Apparel,Running Sneakers,1,3499.0,3499.0
+1043,1043,Electronics,Wireless Mouse,2,1493.85,2987.7
+1044,1044,Home & Living,Ceramic Desk Lamp,2,1699.0,3398.0
+1045,1045,Apparel,Linen Tote,1,799.0,679.15
+1046,1046,Apparel,Cotton Jacket,2,2799.0,5318.1
+1047,1047,Home & Living,Ergonomic Cushion,2,1723.85,3447.7
+1048,1048,Apparel,Running Sneakers,2,3499.0,6648.1
+1049,1049,Home & Living,Minimalist Organizer,1,899.0,899.0
+1050,1050,Apparel,Cotton Jacket,1,3218.85,2736.02
+1051,1051,Electronics,Mechanical Keyboard,2,4483.85,8519.32
+1052,1052,Stationery & Books,Hardcover Dot Journal,1,631.35,536.65
+1053,1053,Home & Living,Ceramic Desk Lamp,2,1953.85,3712.31
+1054,1054,Apparel,Running Sneakers,3,4023.85,12071.55
+1055,1055,Apparel,Running Sneakers,1,3499.0,2974.15
+1056,1056,Stationery & Books,Dual-Tip Pen Set,3,699.0,2097.0
+1057,1057,Stationery & Books,Hardcover Dot Journal,1,631.35,536.65
+1058,1058,Stationery & Books,Analytics Handbook,1,999.0,949.05
+1059,1059,Electronics,Noise-Canceling Headset,1,5173.85,4915.16
+1060,1060,Home & Living,Ergonomic Cushion,2,1723.85,2930.54
+1061,1061,Electronics,Mechanical Keyboard,2,3899.0,7408.1
+1062,1062,Electronics,Wireless Mouse,1,1493.85,1419.16
+1063,1063,Stationery & Books,Dual-Tip Pen Set,1,699.0,699.0
+1064,1064,Electronics,Mechanical Keyboard,1,4483.85,4259.66
+1065,1065,Electronics,USB-C Hub,1,2199.0,2199.0
+1066,1066,Electronics,Mechanical Keyboard,1,3899.0,3509.1
+1067,1067,Stationery & Books,Analytics Handbook,1,999.0,949.05
+1068,1068,Electronics,USB-C Hub,2,2199.0,3958.2
+1069,1069,Electronics,Mechanical Keyboard,1,3899.0,3899.0
+1070,1070,Electronics,USB-C Hub,1,2199.0,1869.15
+1071,1071,Stationery & Books,Hardcover Dot Journal,2,549.0,1098.0
+1072,1072,Apparel,Linen Tote,1,799.0,679.15
+1073,1073,Home & Living,Ceramic Desk Lamp,1,1699.0,1614.05
+1074,1074,Stationery & Books,Analytics Handbook,1,999.0,999.0
+1075,1075,Electronics,Mechanical Keyboard,1,3899.0,3704.05
+1076,1076,Home & Living,Ceramic Desk Lamp,1,1699.0,1699.0
+1077,1077,Apparel,Linen Tote,1,799.0,799.0
+1078,1078,Home & Living,Ergonomic Cushion,2,1499.0,2698.2
+1079,1079,Electronics,Mechanical Keyboard,1,3899.0,3899.0
+1080,1080,Stationery & Books,Analytics Handbook,1,999.0,999.0
+1081,1081,Home & Living,Ceramic Desk Lamp,3,1699.0,4842.15
+1082,1082,Electronics,Wireless Mouse,1,1299.0,1299.0
+1083,1083,Stationery & Books,Dual-Tip Pen Set,1,699.0,664.05
+1084,1084,Electronics,Mechanical Keyboard,1,3899.0,3899.0
+1085,1085,Home & Living,Ceramic Desk Lamp,1,1953.85,1660.77
+1086,1086,Apparel,Running Sneakers,1,4023.85,3420.27
+1087,1087,Home & Living,Ergonomic Cushion,1,1499.0,1499.0
+1088,1088,Apparel,Cotton Jacket,2,3218.85,6437.7
+1089,1089,Electronics,Wireless Mouse,1,1299.0,1169.1
+1090,1090,Home & Living,Minimalist Organizer,3,899.0,2697.0
+1091,1091,Home & Living,Ergonomic Cushion,2,1499.0,2398.4
+1092,1092,Apparel,Cotton Jacket,1,2799.0,2799.0
+1093,1093,Electronics,Wireless Mouse,1,1493.85,1493.85
+1094,1094,Apparel,Cotton Jacket,3,2799.0,7137.45
+1095,1095,Apparel,Cotton Jacket,2,2799.0,5038.2
+1096,1096,Apparel,Linen Tote,2,799.0,1518.1
+1097,1097,Electronics,Wireless Mouse,1,1299.0,1299.0
+1098,1098,Electronics,Mechanical Keyboard,1,3899.0,3899.0
+1099,1099,Electronics,Noise-Canceling Headset,1,4499.0,4499.0
+1100,1100,Electronics,Wireless Mouse,1,1299.0,1234.05
+1101,1101,Electronics,Noise-Canceling Headset,1,4499.0,4049.1
+1102,1102,Stationery & Books,Dual-Tip Pen Set,1,803.85,803.85
+1103,1103,Electronics,Mechanical Keyboard,1,3899.0,3509.1
+1104,1104,Electronics,Noise-Canceling Headset,1,4499.0,4049.1
+1105,1105,Electronics,Mechanical Keyboard,2,3899.0,7798.0
+1106,1106,Stationery & Books,Analytics Handbook,1,999.0,999.0
+1107,1107,Apparel,Running Sneakers,1,3499.0,3324.05
+1108,1108,Home & Living,Minimalist Organizer,1,1033.85,982.16
+1109,1109,Electronics,Noise-Canceling Headset,1,4499.0,4274.05
+1110,1110,Electronics,Wireless Mouse,1,1299.0,1234.05
+1111,1111,Electronics,Wireless Mouse,2,1299.0,2598.0
+1112,1112,Electronics,Noise-Canceling Headset,1,5173.85,4656.47
+1113,1113,Apparel,Linen Tote,1,799.0,799.0
+1114,1114,Home & Living,Ergonomic Cushion,1,1499.0,1499.0
+1115,1115,Electronics,Noise-Canceling Headset,1,4499.0,4049.1
+1116,1116,Stationery & Books,Hardcover Dot Journal,2,549.0,988.2
+1117,1117,Electronics,Wireless Mouse,2,1493.85,2539.54
+1118,1118,Apparel,Running Sneakers,3,3499.0,10497.0
+1119,1119,Electronics,Wireless Mouse,1,1299.0,1299.0
+1120,1120,Stationery & Books,Analytics Handbook,1,1148.85,1033.96
+1121,1121,Electronics,Mechanical Keyboard,1,3899.0,3509.1
+1122,1122,Electronics,USB-C Hub,2,2528.85,5057.7
+1123,1123,Apparel,Running Sneakers,2,3499.0,6648.1
+1124,1124,Home & Living,Ergonomic Cushion,2,1499.0,2848.1
+1125,1125,Stationery & Books,Dual-Tip Pen Set,3,699.0,1677.6
+1126,1126,Electronics,Mechanical Keyboard,2,3899.0,6628.3
+1127,1127,Home & Living,Ceramic Desk Lamp,1,1699.0,1529.1
+1128,1128,Electronics,Noise-Canceling Headset,1,4499.0,4274.05
+1129,1129,Apparel,Cotton Jacket,2,2799.0,5598.0
+1130,1130,Home & Living,Ergonomic Cushion,2,1499.0,2998.0
+1131,1131,Apparel,Running Sneakers,1,3499.0,3499.0
+1132,1132,Stationery & Books,Hardcover Dot Journal,1,549.0,494.1
+1133,1133,Apparel,Linen Tote,2,799.0,1598.0
+1134,1134,Electronics,Noise-Canceling Headset,1,4499.0,4049.1
+1135,1135,Electronics,Mechanical Keyboard,1,3899.0,3899.0
+1136,1136,Apparel,Running Sneakers,1,4023.85,3822.66
+1137,1137,Electronics,USB-C Hub,2,2528.85,5057.7
+1138,1138,Electronics,Noise-Canceling Headset,1,5173.85,4139.08
+1139,1139,Home & Living,Ceramic Desk Lamp,1,1699.0,1699.0
+1140,1140,Apparel,Cotton Jacket,1,2799.0,2799.0
+1141,1141,Home & Living,Ceramic Desk Lamp,1,1699.0,1444.15
+1142,1142,Electronics,Mechanical Keyboard,3,3899.0,11112.15
+1143,1143,Apparel,Linen Tote,1,799.0,719.1
+1144,1144,Apparel,Cotton Jacket,1,2799.0,2799.0
+1145,1145,Electronics,Wireless Mouse,1,1299.0,1234.05
+1146,1146,Apparel,Linen Tote,2,799.0,1598.0
+1147,1147,Home & Living,Ergonomic Cushion,1,1723.85,1723.85
+1148,1148,Home & Living,Ergonomic Cushion,3,1723.85,4395.82
+1149,1149,Electronics,Noise-Canceling Headset,1,4499.0,4499.0
+1150,1150,Electronics,USB-C Hub,1,2199.0,2199.0
+1151,1151,Electronics,Noise-Canceling Headset,3,5173.85,15521.55
+1152,1152,Electronics,USB-C Hub,1,2199.0,2199.0
+1153,1153,Home & Living,Ceramic Desk Lamp,1,1699.0,1614.05
+1154,1154,Apparel,Running Sneakers,3,3499.0,10497.0
+1155,1155,Apparel,Linen Tote,1,799.0,799.0
+1156,1156,Electronics,Mechanical Keyboard,3,3899.0,11112.15
+1157,1157,Apparel,Linen Tote,1,918.85,872.91
+1158,1158,Stationery & Books,Analytics Handbook,1,999.0,949.05
+1159,1159,Apparel,Cotton Jacket,1,2799.0,2659.05
+1160,1160,Apparel,Running Sneakers,3,3499.0,9972.15
+1161,1161,Apparel,Cotton Jacket,1,2799.0,2799.0
+1162,1162,Electronics,Noise-Canceling Headset,1,4499.0,3824.15
+1163,1163,Electronics,Noise-Canceling Headset,1,4499.0,3824.15
+1164,1164,Apparel,Cotton Jacket,1,2799.0,2799.0
+1165,1165,Stationery & Books,Analytics Handbook,1,1148.85,1033.96
+1166,1166,Apparel,Running Sneakers,1,4023.85,4023.85
+1167,1167,Stationery & Books,Hardcover Dot Journal,1,631.35,536.65
+1168,1168,Stationery & Books,Hardcover Dot Journal,3,549.0,1647.0
+1169,1169,Electronics,USB-C Hub,1,2199.0,2089.05
+1170,1170,Electronics,Noise-Canceling Headset,1,4499.0,3824.15
+1171,1171,Apparel,Running Sneakers,1,3499.0,3324.05
+1172,1172,Home & Living,Ceramic Desk Lamp,1,1699.0,1699.0
+1173,1173,Apparel,Running Sneakers,1,3499.0,2799.2
+1174,1174,Apparel,Cotton Jacket,2,2799.0,5598.0
+1175,1175,Apparel,Linen Tote,1,799.0,799.0
+1176,1176,Electronics,USB-C Hub,1,2199.0,2199.0
+1177,1177,Electronics,Noise-Canceling Headset,1,4499.0,4499.0
+1178,1178,Apparel,Linen Tote,1,918.85,826.97
+1179,1179,Apparel,Running Sneakers,1,3499.0,3149.1
+1180,1180,Apparel,Running Sneakers,1,4023.85,3420.27
+1181,1181,Electronics,Noise-Canceling Headset,1,4499.0,3599.2
+1182,1182,Home & Living,Ceramic Desk Lamp,1,1699.0,1699.0
+1183,1183,Apparel,Linen Tote,2,918.85,1745.82
+1184,1184,Apparel,Running Sneakers,1,3499.0,2974.15
+1185,1185,Electronics,Noise-Canceling Headset,1,5173.85,4915.16
+1186,1186,Stationery & Books,Analytics Handbook,1,1148.85,1033.96
+1187,1187,Electronics,Wireless Mouse,1,1493.85,1269.77
+1188,1188,Electronics,USB-C Hub,1,2528.85,2402.41
+1189,1189,Apparel,Running Sneakers,1,4023.85,3822.66
+1190,1190,Electronics,Noise-Canceling Headset,1,5173.85,5173.85
+1191,1191,Home & Living,Ceramic Desk Lamp,1,1699.0,1529.1
+1192,1192,Apparel,Linen Tote,1,918.85,826.97
+1193,1193,Home & Living,Minimalist Organizer,1,1033.85,1033.85
+1194,1194,Electronics,Noise-Canceling Headset,1,5173.85,4139.08
+1195,1195,Electronics,Noise-Canceling Headset,1,4499.0,4274.05
+1196,1196,Electronics,Noise-Canceling Headset,2,5173.85,10347.7
+1197,1197,Home & Living,Ceramic Desk Lamp,1,1953.85,1563.08
+1198,1198,Electronics,USB-C Hub,1,2199.0,2199.0
+1199,1199,Home & Living,Ceramic Desk Lamp,1,1699.0,1614.05
+1200,1200,Home & Living,Ceramic Desk Lamp,1,1953.85,1856.16
+1201,1201,Electronics,USB-C Hub,1,2199.0,2199.0
+1202,1202,Electronics,USB-C Hub,1,2199.0,2199.0
+1203,1203,Apparel,Cotton Jacket,1,2799.0,2799.0
+1204,1204,Stationery & Books,Hardcover Dot Journal,2,631.35,1262.7
+1205,1205,Apparel,Linen Tote,1,799.0,639.2
+1206,1206,Home & Living,Ergonomic Cushion,2,1723.85,3102.93
+1207,1207,Electronics,Mechanical Keyboard,1,4483.85,3811.27
+1208,1208,Apparel,Cotton Jacket,2,3218.85,6437.7
+1209,1209,Apparel,Running Sneakers,1,3499.0,3499.0
+1210,1210,Electronics,Noise-Canceling Headset,2,5173.85,8795.55
+1211,1211,Home & Living,Ceramic Desk Lamp,2,1699.0,3398.0
+1212,1212,Apparel,Cotton Jacket,1,3218.85,2575.08
+1213,1213,Electronics,Mechanical Keyboard,1,3899.0,3899.0
+1214,1214,Electronics,Noise-Canceling Headset,1,5173.85,4915.16
+1215,1215,Electronics,Mechanical Keyboard,2,4483.85,7622.55
+1216,1216,Stationery & Books,Analytics Handbook,1,999.0,999.0
+1217,1217,Home & Living,Minimalist Organizer,3,899.0,2562.15
+1218,1218,Apparel,Linen Tote,1,799.0,759.05
+1219,1219,Electronics,Noise-Canceling Headset,1,4499.0,4499.0
+1220,1220,Home & Living,Ceramic Desk Lamp,1,1699.0,1699.0
+1221,1221,Electronics,Mechanical Keyboard,1,3899.0,3899.0
+1222,1222,Electronics,Mechanical Keyboard,1,3899.0,3899.0
+1223,1223,Apparel,Running Sneakers,2,3499.0,6298.2
+1224,1224,Electronics,USB-C Hub,2,2199.0,4398.0
+1225,1225,Home & Living,Ceramic Desk Lamp,1,1699.0,1529.1
+1226,1226,Home & Living,Ceramic Desk Lamp,1,1953.85,1856.16
+1227,1227,Electronics,Mechanical Keyboard,1,4483.85,4483.85
+1228,1228,Electronics,Wireless Mouse,3,1299.0,3897.0
+1229,1229,Stationery & Books,Hardcover Dot Journal,1,631.35,536.65
+1230,1230,Apparel,Cotton Jacket,1,3218.85,3218.85
+1231,1231,Electronics,Wireless Mouse,1,1493.85,1493.85
+1232,1232,Apparel,Running Sneakers,2,4023.85,8047.7
+1233,1233,Electronics,Mechanical Keyboard,1,3899.0,3899.0
+1234,1234,Home & Living,Ergonomic Cushion,1,1499.0,1274.15
+1235,1235,Stationery & Books,Hardcover Dot Journal,3,549.0,1647.0
+1236,1236,Apparel,Linen Tote,1,918.85,735.08
+1237,1237,Apparel,Running Sneakers,1,3499.0,3499.0
+1238,1238,Electronics,Wireless Mouse,1,1299.0,1169.1
+1239,1239,Home & Living,Minimalist Organizer,1,899.0,899.0
+1240,1240,Apparel,Cotton Jacket,1,3218.85,3057.91
+1241,1241,Electronics,Mechanical Keyboard,2,4483.85,8967.7
+1242,1242,Stationery & Books,Dual-Tip Pen Set,2,803.85,1527.32
+1243,1243,Electronics,Wireless Mouse,1,1299.0,1169.1
+1244,1244,Apparel,Linen Tote,2,918.85,1745.82
+1245,1245,Stationery & Books,Dual-Tip Pen Set,1,803.85,723.47
+1246,1246,Home & Living,Ceramic Desk Lamp,3,1953.85,4689.24
+1247,1247,Stationery & Books,Dual-Tip Pen Set,2,803.85,1607.7
+1248,1248,Home & Living,Ergonomic Cushion,1,1723.85,1723.85
+1249,1249,Electronics,Wireless Mouse,2,1493.85,2390.16
+1250,1250,Electronics,Noise-Canceling Headset,1,5173.85,5173.85
+1251,1251,Stationery & Books,Dual-Tip Pen Set,1,699.0,699.0
+1252,1252,Electronics,Mechanical Keyboard,1,4483.85,3811.27
+1253,1253,Electronics,USB-C Hub,2,2528.85,4804.81
+1254,1254,Home & Living,Minimalist Organizer,1,899.0,809.1
+1255,1255,Electronics,Noise-Canceling Headset,2,5173.85,8795.55
+1256,1256,Stationery & Books,Analytics Handbook,1,999.0,999.0
+1257,1257,Electronics,USB-C Hub,1,2528.85,2275.97
+1258,1258,Electronics,Wireless Mouse,1,1493.85,1195.08
+1259,1259,Home & Living,Ergonomic Cushion,1,1723.85,1723.85
+1260,1260,Stationery & Books,Analytics Handbook,2,999.0,1998.0
+1261,1261,Apparel,Linen Tote,1,918.85,735.08
+1262,1262,Home & Living,Minimalist Organizer,2,899.0,1798.0
+1263,1263,Apparel,Linen Tote,1,799.0,799.0
+1264,1264,Stationery & Books,Dual-Tip Pen Set,2,803.85,1527.32
+1265,1265,Home & Living,Minimalist Organizer,1,899.0,809.1
+1266,1266,Apparel,Cotton Jacket,2,2799.0,4758.3
+1267,1267,Electronics,Mechanical Keyboard,3,3899.0,11697.0
+1268,1268,Electronics,Noise-Canceling Headset,1,4499.0,4274.05
+1269,1269,Stationery & Books,Analytics Handbook,1,999.0,949.05
+1270,1270,Apparel,Cotton Jacket,3,3218.85,8690.9
+1271,1271,Electronics,Mechanical Keyboard,2,3899.0,7798.0
+1272,1272,Apparel,Cotton Jacket,1,3218.85,3218.85
+1273,1273,Apparel,Running Sneakers,2,4023.85,8047.7
+1274,1274,Apparel,Linen Tote,2,799.0,1278.4
+1275,1275,Home & Living,Minimalist Organizer,1,899.0,899.0
+1276,1276,Electronics,USB-C Hub,1,2199.0,2089.05
+1277,1277,Home & Living,Minimalist Organizer,1,899.0,764.15
+1278,1278,Home & Living,Ceramic Desk Lamp,2,1699.0,3228.1
+1279,1279,Electronics,Mechanical Keyboard,1,4483.85,4483.85
+1280,1280,Apparel,Cotton Jacket,2,2799.0,5598.0
+1281,1281,Stationery & Books,Dual-Tip Pen Set,1,699.0,664.05
+1282,1282,Electronics,USB-C Hub,2,2199.0,3958.2
+1283,1283,Apparel,Running Sneakers,1,3499.0,3499.0
+1284,1284,Stationery & Books,Dual-Tip Pen Set,2,699.0,1398.0
+1285,1285,Electronics,Wireless Mouse,3,1299.0,3312.45
+1286,1286,Stationery & Books,Dual-Tip Pen Set,2,803.85,1527.32
+1287,1287,Home & Living,Ceramic Desk Lamp,2,1953.85,3712.31
+1288,1288,Electronics,Mechanical Keyboard,1,3899.0,3704.05
+1289,1289,Electronics,Noise-Canceling Headset,2,4499.0,7198.4
+1290,1290,Electronics,Noise-Canceling Headset,1,4499.0,4499.0
+1291,1291,Apparel,Cotton Jacket,1,2799.0,2659.05
+1292,1292,Electronics,Noise-Canceling Headset,1,5173.85,5173.85
+1293,1293,Stationery & Books,Hardcover Dot Journal,1,549.0,494.1
+1294,1294,Electronics,Noise-Canceling Headset,2,4499.0,7198.4
+1295,1295,Electronics,USB-C Hub,3,2199.0,5607.45
+1296,1296,Home & Living,Ergonomic Cushion,2,1499.0,2848.1
+1297,1297,Stationery & Books,Analytics Handbook,3,999.0,2697.3
+1298,1298,Electronics,Noise-Canceling Headset,1,4499.0,4049.1
+1299,1299,Electronics,Wireless Mouse,1,1493.85,1344.46
+1300,1300,Apparel,Cotton Jacket,2,3218.85,6437.7
+1301,1301,Electronics,Mechanical Keyboard,1,3899.0,3899.0
+1302,1302,Home & Living,Ceramic Desk Lamp,2,1953.85,3907.7
+1303,1303,Home & Living,Minimalist Organizer,1,1033.85,1033.85
+1304,1304,Home & Living,Minimalist Organizer,1,1033.85,1033.85
+1305,1305,Electronics,Wireless Mouse,2,1299.0,2338.2
+1306,1306,Home & Living,Minimalist Organizer,1,899.0,899.0
+1307,1307,Home & Living,Ergonomic Cushion,2,1499.0,2548.3
+1308,1308,Home & Living,Ergonomic Cushion,1,1723.85,1637.66
+1309,1309,Home & Living,Ergonomic Cushion,1,1499.0,1424.05
+1310,1310,Apparel,Cotton Jacket,1,2799.0,2379.15
+1311,1311,Electronics,Noise-Canceling Headset,2,5173.85,8278.16
+1312,1312,Electronics,Noise-Canceling Headset,2,4499.0,8098.2
+1313,1313,Home & Living,Ergonomic Cushion,1,1499.0,1424.05
+1314,1314,Home & Living,Ergonomic Cushion,1,1499.0,1424.05
+1315,1315,Home & Living,Minimalist Organizer,1,899.0,899.0
+1316,1316,Apparel,Running Sneakers,1,4023.85,3822.66
+1317,1317,Electronics,Wireless Mouse,1,1299.0,1299.0
+1318,1318,Electronics,Wireless Mouse,1,1493.85,1493.85
+1319,1319,Electronics,Wireless Mouse,1,1299.0,1104.15
+1320,1320,Electronics,USB-C Hub,1,2199.0,1869.15
+1321,1321,Electronics,Noise-Canceling Headset,1,4499.0,4274.05
+1322,1322,Electronics,Noise-Canceling Headset,2,4499.0,8998.0
+1323,1323,Stationery & Books,Hardcover Dot Journal,2,631.35,1262.7
+1324,1324,Apparel,Running Sneakers,2,3499.0,6648.1
+1325,1325,Electronics,Mechanical Keyboard,1,3899.0,3119.2
+1326,1326,Electronics,USB-C Hub,1,2199.0,2089.05
+1327,1327,Home & Living,Ceramic Desk Lamp,1,1699.0,1699.0
+1328,1328,Stationery & Books,Analytics Handbook,1,999.0,849.15
+1329,1329,Electronics,USB-C Hub,2,2528.85,4046.16
+1330,1330,Home & Living,Minimalist Organizer,1,899.0,854.05
+1331,1331,Electronics,Wireless Mouse,1,1299.0,1299.0
+1332,1332,Apparel,Cotton Jacket,1,2799.0,2799.0
+1333,1333,Electronics,Mechanical Keyboard,3,3899.0,9942.45
+1334,1334,Electronics,Noise-Canceling Headset,1,4499.0,4499.0
+1335,1335,Electronics,Mechanical Keyboard,2,3899.0,7798.0
+1336,1336,Apparel,Running Sneakers,1,4023.85,3822.66
+1337,1337,Home & Living,Ergonomic Cushion,1,1499.0,1274.15
+1338,1338,Electronics,Noise-Canceling Headset,1,4499.0,4499.0
+1339,1339,Electronics,USB-C Hub,1,2199.0,1869.15
+1340,1340,Home & Living,Minimalist Organizer,1,899.0,899.0
+1341,1341,Electronics,USB-C Hub,1,2199.0,1869.15
+1342,1342,Stationery & Books,Hardcover Dot Journal,1,631.35,536.65
+1343,1343,Stationery & Books,Hardcover Dot Journal,1,631.35,536.65
+1344,1344,Apparel,Linen Tote,1,799.0,719.1
+1345,1345,Stationery & Books,Analytics Handbook,3,999.0,2997.0
+1346,1346,Apparel,Cotton Jacket,1,3218.85,3057.91
+1347,1347,Stationery & Books,Analytics Handbook,1,999.0,899.1
+1348,1348,Electronics,Mechanical Keyboard,1,3899.0,3509.1
+1349,1349,Home & Living,Ceramic Desk Lamp,1,1953.85,1953.85
+1350,1350,Electronics,Mechanical Keyboard,2,3899.0,6628.3
+1351,1351,Electronics,USB-C Hub,3,2528.85,6069.24
+1352,1352,Apparel,Running Sneakers,2,3499.0,6298.2
+1353,1353,Electronics,Mechanical Keyboard,1,4483.85,4259.66
+1354,1354,Apparel,Cotton Jacket,2,2799.0,5598.0
+1355,1355,Home & Living,Minimalist Organizer,1,899.0,854.05
+1356,1356,Home & Living,Ceramic Desk Lamp,2,1699.0,3058.2
+1357,1357,Home & Living,Ceramic Desk Lamp,1,1699.0,1699.0
+1358,1358,Electronics,Noise-Canceling Headset,1,4499.0,4499.0
+1359,1359,Electronics,Wireless Mouse,2,1493.85,2688.93
+1360,1360,Home & Living,Ceramic Desk Lamp,2,1699.0,3398.0
+1361,1361,Electronics,USB-C Hub,1,2199.0,2199.0
+1362,1362,Stationery & Books,Analytics Handbook,1,1148.85,1091.41
+1363,1363,Electronics,Mechanical Keyboard,1,4483.85,4035.47
+1364,1364,Apparel,Running Sneakers,1,4023.85,3822.66
+1365,1365,Apparel,Running Sneakers,1,4023.85,3822.66
+1366,1366,Electronics,Mechanical Keyboard,1,4483.85,4035.47
+1367,1367,Apparel,Cotton Jacket,1,2799.0,2519.1
+1368,1368,Electronics,Mechanical Keyboard,1,4483.85,4035.47
+1369,1369,Electronics,Mechanical Keyboard,3,4483.85,12106.4
+1370,1370,Electronics,Wireless Mouse,2,1299.0,2598.0
+1371,1371,Electronics,Mechanical Keyboard,1,3899.0,3314.15
+1372,1372,Apparel,Running Sneakers,2,3499.0,6998.0
+1373,1373,Electronics,Mechanical Keyboard,1,4483.85,4259.66
+1374,1374,Stationery & Books,Dual-Tip Pen Set,1,699.0,699.0
+1375,1375,Apparel,Linen Tote,1,918.85,918.85
+1376,1376,Electronics,USB-C Hub,2,2199.0,4398.0
+1377,1377,Electronics,Wireless Mouse,2,1493.85,2688.93
+1378,1378,Home & Living,Ceramic Desk Lamp,1,1953.85,1953.85
+1379,1379,Electronics,Wireless Mouse,1,1493.85,1493.85
+1380,1380,Home & Living,Ergonomic Cushion,1,1499.0,1274.15
+1381,1381,Apparel,Linen Tote,1,918.85,918.85
+1382,1382,Electronics,Noise-Canceling Headset,1,5173.85,5173.85
+1383,1383,Electronics,Wireless Mouse,1,1493.85,1269.77
+1384,1384,Electronics,Mechanical Keyboard,1,3899.0,3704.05
+1385,1385,Stationery & Books,Hardcover Dot Journal,1,549.0,466.65
+1386,1386,Apparel,Linen Tote,2,918.85,1837.7
+1387,1387,Stationery & Books,Hardcover Dot Journal,2,631.35,1199.57
+1388,1388,Electronics,Mechanical Keyboard,2,3899.0,7798.0
+1389,1389,Apparel,Linen Tote,2,918.85,1562.05
+1390,1390,Stationery & Books,Dual-Tip Pen Set,1,699.0,699.0
+1391,1391,Electronics,USB-C Hub,2,2199.0,4398.0
+1392,1392,Electronics,Noise-Canceling Headset,1,4499.0,4049.1
+1393,1393,Apparel,Cotton Jacket,1,2799.0,2519.1
+1394,1394,Apparel,Linen Tote,1,918.85,872.91
+1395,1395,Home & Living,Ceramic Desk Lamp,3,1699.0,5097.0
+1396,1396,Apparel,Linen Tote,1,918.85,735.08
+1397,1397,Electronics,USB-C Hub,1,2199.0,2199.0
+1398,1398,Home & Living,Ergonomic Cushion,2,1499.0,2998.0
+1399,1399,Home & Living,Minimalist Organizer,1,899.0,899.0
+1400,1400,Electronics,Mechanical Keyboard,1,3899.0,3314.15
+1401,1401,Stationery & Books,Hardcover Dot Journal,2,549.0,1098.0
+1402,1402,Apparel,Linen Tote,1,799.0,759.05
+1403,1403,Apparel,Cotton Jacket,2,3218.85,6437.7
+1404,1404,Electronics,Mechanical Keyboard,1,4483.85,4483.85
+1405,1405,Apparel,Running Sneakers,1,4023.85,3420.27
+1406,1406,Electronics,Wireless Mouse,3,1493.85,4257.47
+1407,1407,Apparel,Cotton Jacket,2,3218.85,5793.93
+1408,1408,Electronics,Noise-Canceling Headset,1,5173.85,4915.16
+1409,1409,Electronics,Noise-Canceling Headset,1,4499.0,3824.15
+1410,1410,Electronics,USB-C Hub,1,2199.0,2199.0
+1411,1411,Apparel,Linen Tote,1,918.85,918.85
+1412,1412,Electronics,Mechanical Keyboard,2,3899.0,7018.2
+1413,1413,Electronics,Noise-Canceling Headset,2,4499.0,8098.2
+1414,1414,Apparel,Linen Tote,1,918.85,826.97
+1415,1415,Home & Living,Ergonomic Cushion,1,1499.0,1499.0
+1416,1416,Home & Living,Ceramic Desk Lamp,1,1699.0,1529.1
+1417,1417,Electronics,Wireless Mouse,1,1299.0,1169.1
+1418,1418,Stationery & Books,Analytics Handbook,1,1148.85,976.52
+1419,1419,Home & Living,Ceramic Desk Lamp,3,1953.85,5275.39
+1420,1420,Electronics,USB-C Hub,1,2528.85,2402.41
+1421,1421,Apparel,Linen Tote,1,918.85,872.91
+1422,1422,Electronics,Noise-Canceling Headset,1,5173.85,4656.47
+1423,1423,Home & Living,Minimalist Organizer,2,1033.85,2067.7
+1424,1424,Electronics,USB-C Hub,2,2199.0,4178.1
+1425,1425,Apparel,Linen Tote,1,799.0,799.0
+1426,1426,Stationery & Books,Analytics Handbook,2,999.0,1998.0
+1427,1427,Electronics,Mechanical Keyboard,2,3899.0,6628.3
+1428,1428,Electronics,USB-C Hub,2,2199.0,4398.0
+1429,1429,Home & Living,Ceramic Desk Lamp,1,1699.0,1699.0
+1430,1430,Home & Living,Ergonomic Cushion,1,1499.0,1349.1
+1431,1431,Electronics,Mechanical Keyboard,1,3899.0,3704.05
+1432,1432,Electronics,Noise-Canceling Headset,3,4499.0,13497.0
+1433,1433,Apparel,Running Sneakers,2,4023.85,7242.93
+1434,1434,Electronics,Wireless Mouse,1,1299.0,1299.0
+1435,1435,Stationery & Books,Dual-Tip Pen Set,2,699.0,1328.1
+1436,1436,Electronics,Noise-Canceling Headset,1,5173.85,4656.47
+1437,1437,Stationery & Books,Dual-Tip Pen Set,1,803.85,763.66
+1438,1438,Home & Living,Minimalist Organizer,2,899.0,1798.0
+1439,1439,Stationery & Books,Dual-Tip Pen Set,3,699.0,1992.15
+1440,1440,Apparel,Running Sneakers,1,3499.0,3499.0
+1441,1441,Electronics,Wireless Mouse,3,1493.85,4481.55
+1442,1442,Home & Living,Ergonomic Cushion,3,1723.85,5171.55
+1443,1443,Home & Living,Minimalist Organizer,1,899.0,719.2
+1444,1444,Home & Living,Ergonomic Cushion,2,1499.0,2398.4
+1445,1445,Electronics,Mechanical Keyboard,2,4483.85,7622.55
+1446,1446,Electronics,Wireless Mouse,1,1493.85,1493.85
+1447,1447,Apparel,Cotton Jacket,1,2799.0,2379.15
+1448,1448,Home & Living,Ergonomic Cushion,1,1499.0,1499.0
+1449,1449,Electronics,USB-C Hub,1,2199.0,2199.0
+1450,1450,Electronics,Noise-Canceling Headset,1,5173.85,4656.47
+1451,1451,Electronics,USB-C Hub,3,2199.0,6597.0
+1452,1452,Electronics,Mechanical Keyboard,1,3899.0,3704.05
+1453,1453,Electronics,Noise-Canceling Headset,2,4499.0,8998.0
+1454,1454,Home & Living,Ceramic Desk Lamp,1,1953.85,1953.85
+1455,1455,Apparel,Linen Tote,1,799.0,799.0
+1456,1456,Apparel,Cotton Jacket,1,2799.0,2659.05
+1457,1457,Home & Living,Ergonomic Cushion,2,1499.0,2848.1
+1458,1458,Electronics,USB-C Hub,1,2199.0,2199.0
+1459,1459,Electronics,Mechanical Keyboard,1,3899.0,3899.0
+1460,1460,Home & Living,Ergonomic Cushion,1,1499.0,1499.0
+1461,1461,Electronics,USB-C Hub,2,2199.0,4398.0
+1462,1462,Electronics,USB-C Hub,2,2199.0,4398.0
+1463,1463,Electronics,Mechanical Keyboard,2,3899.0,6628.3
+1464,1464,Apparel,Cotton Jacket,2,2799.0,5318.1
+1465,1465,Electronics,Mechanical Keyboard,1,4483.85,4035.47
+1466,1466,Electronics,USB-C Hub,1,2199.0,2089.05
+1467,1467,Electronics,Noise-Canceling Headset,1,4499.0,4499.0
+1468,1468,Electronics,Mechanical Keyboard,2,3899.0,7798.0
+1469,1469,Apparel,Running Sneakers,1,3499.0,3149.1
+1470,1470,Electronics,USB-C Hub,2,2199.0,4178.1
+1471,1471,Electronics,USB-C Hub,1,2199.0,2199.0
+1472,1472,Electronics,Noise-Canceling Headset,2,5173.85,10347.7
+1473,1473,Home & Living,Minimalist Organizer,1,1033.85,982.16
+1474,1474,Electronics,Noise-Canceling Headset,1,4499.0,4499.0
+1475,1475,Home & Living,Minimalist Organizer,1,1033.85,982.16
+1476,1476,Electronics,Noise-Canceling Headset,1,4499.0,4499.0
+1477,1477,Electronics,Noise-Canceling Headset,3,5173.85,13969.4
+1478,1478,Apparel,Linen Tote,3,918.85,2480.9
+1479,1479,Apparel,Running Sneakers,1,3499.0,3149.1
+1480,1480,Electronics,Mechanical Keyboard,1,3899.0,3509.1
+1481,1481,Apparel,Running Sneakers,2,3499.0,6998.0
+1482,1482,Apparel,Cotton Jacket,2,2799.0,5038.2
+1483,1483,Home & Living,Minimalist Organizer,1,899.0,899.0
+1484,1484,Apparel,Running Sneakers,1,4023.85,3822.66
+1485,1485,Home & Living,Ceramic Desk Lamp,1,1953.85,1856.16
+1486,1486,Electronics,Wireless Mouse,1,1299.0,1299.0
+1487,1487,Electronics,USB-C Hub,1,2199.0,2089.05
+1488,1488,Apparel,Running Sneakers,1,4023.85,3420.27
+1489,1489,Electronics,USB-C Hub,2,2199.0,4398.0
+1490,1490,Apparel,Running Sneakers,2,4023.85,8047.7
+1491,1491,Stationery & Books,Analytics Handbook,3,999.0,2997.0
+1492,1492,Apparel,Running Sneakers,2,4023.85,6840.55
+1493,1493,Apparel,Running Sneakers,1,4023.85,3420.27
+1494,1494,Electronics,USB-C Hub,1,2528.85,2149.52
+1495,1495,Stationery & Books,Hardcover Dot Journal,1,549.0,494.1
+1496,1496,Apparel,Cotton Jacket,1,3218.85,2736.02
+1497,1497,Electronics,Wireless Mouse,2,1299.0,2598.0
+1498,1498,Home & Living,Ceramic Desk Lamp,2,1699.0,2888.3
+1499,1499,Home & Living,Minimalist Organizer,3,899.0,2697.0
+1500,1500,Apparel,Cotton Jacket,1,2799.0,2659.05
+1501,1501,Home & Living,Ceramic Desk Lamp,1,1699.0,1699.0
+1502,1502,Electronics,Noise-Canceling Headset,1,4499.0,4274.05
+1503,1503,Apparel,Cotton Jacket,1,2799.0,2379.15
+1504,1504,Electronics,USB-C Hub,1,2199.0,1869.15
+1505,1505,Home & Living,Minimalist Organizer,1,899.0,854.05
+1506,1506,Electronics,USB-C Hub,3,2199.0,5937.3
+1507,1507,Stationery & Books,Hardcover Dot Journal,1,549.0,549.0
+1508,1508,Electronics,USB-C Hub,1,2199.0,2089.05
+1509,1509,Home & Living,Ceramic Desk Lamp,2,1699.0,3398.0
+1510,1510,Apparel,Running Sneakers,1,3499.0,3149.1
+1511,1511,Electronics,USB-C Hub,2,2199.0,4398.0
+1512,1512,Electronics,Wireless Mouse,2,1493.85,2987.7
+1513,1513,Electronics,Noise-Canceling Headset,2,4499.0,8098.2
+1514,1514,Stationery & Books,Analytics Handbook,1,999.0,999.0
+1515,1515,Home & Living,Ceramic Desk Lamp,3,1699.0,5097.0
+1516,1516,Electronics,Mechanical Keyboard,1,4483.85,4483.85
+1517,1517,Stationery & Books,Hardcover Dot Journal,1,549.0,521.55
+1518,1518,Electronics,Mechanical Keyboard,2,3899.0,6628.3
+1519,1519,Stationery & Books,Dual-Tip Pen Set,2,803.85,1366.55
+1520,1520,Electronics,Noise-Canceling Headset,1,5173.85,4915.16
+1521,1521,Stationery & Books,Dual-Tip Pen Set,1,803.85,683.27
+1522,1522,Apparel,Running Sneakers,1,3499.0,3499.0
+1523,1523,Home & Living,Minimalist Organizer,1,1033.85,982.16
+1524,1524,Electronics,Wireless Mouse,1,1299.0,1299.0
+1525,1525,Home & Living,Minimalist Organizer,1,899.0,899.0
+1526,1526,Electronics,USB-C Hub,1,2528.85,2402.41
+1527,1527,Home & Living,Ergonomic Cushion,1,1723.85,1723.85
+1528,1528,Apparel,Running Sneakers,1,3499.0,3499.0
+1529,1529,Stationery & Books,Hardcover Dot Journal,1,549.0,549.0
+1530,1530,Electronics,Noise-Canceling Headset,1,5173.85,5173.85
+1531,1531,Apparel,Running Sneakers,3,3499.0,10497.0
+1532,1532,Stationery & Books,Hardcover Dot Journal,1,631.35,536.65
+1533,1533,Electronics,Noise-Canceling Headset,1,4499.0,4499.0
+1534,1534,Electronics,Noise-Canceling Headset,1,4499.0,4499.0
+1535,1535,Apparel,Linen Tote,1,918.85,781.02
+1536,1536,Electronics,Wireless Mouse,1,1493.85,1344.46
+1537,1537,Electronics,USB-C Hub,3,2199.0,5937.3
+1538,1538,Electronics,Noise-Canceling Headset,1,4499.0,4049.1
+1539,1539,Electronics,Noise-Canceling Headset,1,5173.85,4397.77
+1540,1540,Home & Living,Ergonomic Cushion,1,1499.0,1424.05
+1541,1541,Stationery & Books,Analytics Handbook,1,1148.85,1148.85
+1542,1542,Home & Living,Ceramic Desk Lamp,1,1699.0,1359.2
+1543,1543,Apparel,Cotton Jacket,2,3218.85,6437.7
+1544,1544,Apparel,Running Sneakers,1,3499.0,3149.1
+1545,1545,Apparel,Linen Tote,1,799.0,799.0
+1546,1546,Electronics,Mechanical Keyboard,1,4483.85,4483.85
+1547,1547,Stationery & Books,Analytics Handbook,1,1148.85,1033.96
+1548,1548,Electronics,Mechanical Keyboard,3,4483.85,13451.55
+1549,1549,Apparel,Running Sneakers,3,3499.0,10497.0
+1550,1550,Apparel,Cotton Jacket,1,2799.0,2659.05
+1551,1551,Electronics,Noise-Canceling Headset,3,4499.0,13497.0
+1552,1552,Home & Living,Ceramic Desk Lamp,2,1699.0,3058.2
+1553,1553,Apparel,Cotton Jacket,2,3218.85,6115.81
+1554,1554,Electronics,Mechanical Keyboard,1,3899.0,3509.1
+1555,1555,Apparel,Cotton Jacket,2,3218.85,6115.81
+1556,1556,Stationery & Books,Dual-Tip Pen Set,2,699.0,1258.2
+1557,1557,Apparel,Running Sneakers,1,3499.0,3499.0
+1558,1558,Stationery & Books,Hardcover Dot Journal,3,549.0,1482.3
+1559,1559,Apparel,Linen Tote,3,918.85,2343.07
+1560,1560,Stationery & Books,Dual-Tip Pen Set,1,699.0,699.0
+1561,1561,Electronics,Noise-Canceling Headset,2,4499.0,8548.1
+1562,1562,Electronics,Wireless Mouse,1,1299.0,1299.0
+1563,1563,Home & Living,Minimalist Organizer,1,899.0,899.0
+1564,1564,Apparel,Cotton Jacket,2,2799.0,5598.0
+1565,1565,Apparel,Cotton Jacket,1,2799.0,2239.2
+1566,1566,Electronics,Wireless Mouse,1,1493.85,1419.16
+1567,1567,Stationery & Books,Hardcover Dot Journal,1,549.0,549.0
+1568,1568,Apparel,Cotton Jacket,2,2799.0,4758.3
+1569,1569,Home & Living,Minimalist Organizer,1,899.0,809.1
+1570,1570,Home & Living,Ergonomic Cushion,1,1499.0,1349.1
+1571,1571,Home & Living,Ergonomic Cushion,1,1499.0,1349.1
+1572,1572,Electronics,USB-C Hub,1,2199.0,2199.0
+1573,1573,Electronics,Wireless Mouse,1,1299.0,1299.0
+1574,1574,Stationery & Books,Dual-Tip Pen Set,2,803.85,1607.7
+1575,1575,Stationery & Books,Hardcover Dot Journal,2,631.35,1262.7
+1576,1576,Apparel,Linen Tote,1,918.85,918.85
+1577,1577,Stationery & Books,Analytics Handbook,1,1148.85,1148.85
+1578,1578,Electronics,USB-C Hub,1,2528.85,2528.85
+1579,1579,Apparel,Cotton Jacket,1,3218.85,2575.08
+1580,1580,Stationery & Books,Analytics Handbook,2,999.0,1898.1
+1581,1581,Apparel,Running Sneakers,1,3499.0,2974.15
+1582,1582,Electronics,Mechanical Keyboard,1,4483.85,4483.85
+1583,1583,Home & Living,Ergonomic Cushion,1,1499.0,1274.15
+1584,1584,Apparel,Running Sneakers,1,4023.85,3621.47
+1585,1585,Home & Living,Ceramic Desk Lamp,3,1699.0,4842.15
+1586,1586,Apparel,Linen Tote,3,799.0,2037.45
+1587,1587,Stationery & Books,Hardcover Dot Journal,1,549.0,549.0
+1588,1588,Stationery & Books,Analytics Handbook,1,1148.85,1091.41
+1589,1589,Electronics,Wireless Mouse,2,1299.0,2598.0
+1590,1590,Home & Living,Ergonomic Cushion,1,1499.0,1499.0
+1591,1591,Apparel,Linen Tote,1,799.0,759.05
+1592,1592,Apparel,Cotton Jacket,1,3218.85,2736.02
+1593,1593,Apparel,Cotton Jacket,2,2799.0,4478.4
+1594,1594,Electronics,Noise-Canceling Headset,1,5173.85,4656.47
+1595,1595,Electronics,USB-C Hub,1,2528.85,2275.97
+1596,1596,Electronics,Noise-Canceling Headset,1,4499.0,4499.0
+1597,1597,Electronics,Mechanical Keyboard,2,3899.0,7798.0
+1598,1598,Electronics,USB-C Hub,1,2199.0,2199.0
+1599,1599,Home & Living,Minimalist Organizer,1,1033.85,930.46
+1600,1600,Apparel,Running Sneakers,1,4023.85,4023.85
+1601,1601,Electronics,Noise-Canceling Headset,2,4499.0,8998.0
+1602,1602,Apparel,Running Sneakers,1,3499.0,3499.0
+1603,1603,Apparel,Cotton Jacket,1,3218.85,2896.97
+1604,1604,Electronics,USB-C Hub,1,2199.0,1759.2
+1605,1605,Home & Living,Minimalist Organizer,1,899.0,809.1
+1606,1606,Apparel,Running Sneakers,1,3499.0,2974.15
+1607,1607,Apparel,Running Sneakers,1,3499.0,3499.0
+1608,1608,Home & Living,Ergonomic Cushion,1,1499.0,1499.0
+1609,1609,Electronics,Noise-Canceling Headset,1,4499.0,4499.0
+1610,1610,Electronics,Mechanical Keyboard,1,3899.0,3899.0
+1611,1611,Electronics,Mechanical Keyboard,1,4483.85,4483.85
+1612,1612,Electronics,Mechanical Keyboard,1,4483.85,4259.66
+1613,1613,Electronics,Wireless Mouse,1,1299.0,1234.05
+1614,1614,Electronics,USB-C Hub,1,2199.0,1979.1
+1615,1615,Electronics,Noise-Canceling Headset,1,4499.0,4049.1
+1616,1616,Apparel,Running Sneakers,1,4023.85,4023.85
+1617,1617,Stationery & Books,Hardcover Dot Journal,1,549.0,549.0
+1618,1618,Electronics,USB-C Hub,1,2199.0,2199.0
+1619,1619,Electronics,Noise-Canceling Headset,1,5173.85,4397.77
+1620,1620,Electronics,USB-C Hub,2,2199.0,4178.1
+1621,1621,Home & Living,Minimalist Organizer,1,1033.85,1033.85
+1622,1622,Electronics,Mechanical Keyboard,1,3899.0,3704.05
+1623,1623,Electronics,Wireless Mouse,2,1299.0,2468.1
+1624,1624,Apparel,Cotton Jacket,1,2799.0,2799.0
+1625,1625,Electronics,Noise-Canceling Headset,1,5173.85,4656.47
+1626,1626,Apparel,Cotton Jacket,1,3218.85,2896.97
+1627,1627,Home & Living,Ergonomic Cushion,1,1723.85,1551.46
+1628,1628,Home & Living,Ergonomic Cushion,3,1723.85,4395.82
+1629,1629,Apparel,Running Sneakers,1,4023.85,4023.85
+1630,1630,Electronics,USB-C Hub,1,2528.85,2528.85
+1631,1631,Apparel,Linen Tote,1,799.0,799.0
+1632,1632,Home & Living,Minimalist Organizer,1,899.0,854.05
+1633,1633,Home & Living,Minimalist Organizer,1,899.0,899.0
+1634,1634,Electronics,Wireless Mouse,2,1299.0,2598.0
+1635,1635,Electronics,Noise-Canceling Headset,1,4499.0,4049.1
+1636,1636,Apparel,Linen Tote,2,799.0,1358.3
+1637,1637,Electronics,USB-C Hub,1,2199.0,1869.15
+1638,1638,Home & Living,Ergonomic Cushion,1,1499.0,1499.0
+1639,1639,Apparel,Cotton Jacket,2,3218.85,6437.7
+1640,1640,Electronics,Mechanical Keyboard,1,3899.0,3704.05
+1641,1641,Electronics,Mechanical Keyboard,1,4483.85,4483.85
+1642,1642,Apparel,Linen Tote,1,918.85,826.97
+1643,1643,Stationery & Books,Hardcover Dot Journal,1,549.0,466.65
+1644,1644,Electronics,Wireless Mouse,1,1299.0,1299.0
+1645,1645,Electronics,Wireless Mouse,1,1493.85,1344.46
+1646,1646,Apparel,Cotton Jacket,1,2799.0,2379.15
+1647,1647,Home & Living,Minimalist Organizer,2,1033.85,1964.31
+1648,1648,Apparel,Linen Tote,1,799.0,799.0
+1649,1649,Electronics,Mechanical Keyboard,2,3899.0,7408.1
+1650,1650,Electronics,Wireless Mouse,3,1299.0,3507.3
+1651,1651,Electronics,Noise-Canceling Headset,2,5173.85,9830.32
+1652,1652,Stationery & Books,Dual-Tip Pen Set,1,803.85,643.08
+1653,1653,Home & Living,Ceramic Desk Lamp,1,1953.85,1856.16
+1654,1654,Electronics,USB-C Hub,1,2199.0,2089.05
+1655,1655,Stationery & Books,Analytics Handbook,1,1148.85,976.52
+1656,1656,Home & Living,Minimalist Organizer,3,899.0,2697.0
+1657,1657,Electronics,Noise-Canceling Headset,1,5173.85,5173.85
+1658,1658,Electronics,USB-C Hub,1,2199.0,1979.1
+1659,1659,Home & Living,Ceramic Desk Lamp,2,1699.0,3398.0
+1660,1660,Home & Living,Minimalist Organizer,2,899.0,1618.2
+1661,1661,Electronics,USB-C Hub,1,2199.0,1979.1
+1662,1662,Stationery & Books,Dual-Tip Pen Set,1,699.0,664.05
+1663,1663,Stationery & Books,Analytics Handbook,1,999.0,899.1
+1664,1664,Electronics,Mechanical Keyboard,1,4483.85,4483.85
+1665,1665,Stationery & Books,Hardcover Dot Journal,3,549.0,1399.95
+1666,1666,Home & Living,Minimalist Organizer,1,1033.85,1033.85
+1667,1667,Apparel,Cotton Jacket,1,3218.85,2736.02
+1668,1668,Stationery & Books,Analytics Handbook,1,1148.85,976.52
+1669,1669,Electronics,Wireless Mouse,1,1493.85,1493.85
+1670,1670,Stationery & Books,Hardcover Dot Journal,2,631.35,1073.3
+1671,1671,Electronics,Mechanical Keyboard,1,3899.0,3899.0
+1672,1672,Electronics,Wireless Mouse,2,1299.0,2598.0
+1673,1673,Apparel,Linen Tote,1,918.85,872.91
+1674,1674,Electronics,Mechanical Keyboard,1,4483.85,4259.66
+1675,1675,Electronics,Wireless Mouse,1,1493.85,1493.85
+1676,1676,Stationery & Books,Analytics Handbook,1,999.0,899.1
+1677,1677,Electronics,Mechanical Keyboard,2,3899.0,7018.2
+1678,1678,Stationery & Books,Dual-Tip Pen Set,2,699.0,1398.0
+1679,1679,Apparel,Linen Tote,2,918.85,1837.7
+1680,1680,Apparel,Cotton Jacket,1,2799.0,2379.15
+1681,1681,Apparel,Cotton Jacket,1,3218.85,3218.85
+1682,1682,Apparel,Cotton Jacket,1,2799.0,2239.2
+1683,1683,Home & Living,Minimalist Organizer,1,1033.85,982.16
+1684,1684,Apparel,Cotton Jacket,2,2799.0,4758.3
+1685,1685,Apparel,Cotton Jacket,1,3218.85,3218.85
+1686,1686,Home & Living,Ergonomic Cushion,1,1723.85,1723.85
+1687,1687,Home & Living,Ceramic Desk Lamp,1,1953.85,1563.08
+1688,1688,Home & Living,Minimalist Organizer,1,1033.85,1033.85
+1689,1689,Apparel,Running Sneakers,1,3499.0,3499.0
+1690,1690,Apparel,Running Sneakers,1,3499.0,3499.0
+1691,1691,Electronics,Mechanical Keyboard,2,3899.0,7798.0
+1692,1692,Stationery & Books,Hardcover Dot Journal,1,631.35,631.35
+1693,1693,Apparel,Linen Tote,1,799.0,799.0
+1694,1694,Electronics,Noise-Canceling Headset,3,4499.0,13497.0
+1695,1695,Electronics,Wireless Mouse,3,1299.0,3507.3
+1696,1696,Electronics,Mechanical Keyboard,1,4483.85,4035.47
+1697,1697,Apparel,Linen Tote,1,918.85,872.91
+1698,1698,Stationery & Books,Hardcover Dot Journal,2,631.35,1136.43
+1699,1699,Stationery & Books,Hardcover Dot Journal,1,549.0,521.55
+1700,1700,Electronics,USB-C Hub,3,2528.85,6448.57
+1701,1701,Apparel,Cotton Jacket,1,2799.0,2799.0
+1702,1702,Apparel,Linen Tote,1,799.0,799.0
+1703,1703,Electronics,USB-C Hub,2,2199.0,4178.1
+1704,1704,Home & Living,Minimalist Organizer,1,899.0,899.0
+1705,1705,Electronics,Noise-Canceling Headset,1,4499.0,3824.15
+1706,1706,Apparel,Linen Tote,1,799.0,639.2
+1707,1707,Stationery & Books,Hardcover Dot Journal,1,549.0,494.1
+1708,1708,Apparel,Cotton Jacket,1,2799.0,2799.0
+1709,1709,Apparel,Cotton Jacket,1,2799.0,2659.05
+1710,1710,Home & Living,Ergonomic Cushion,1,1499.0,1499.0
+1711,1711,Electronics,USB-C Hub,1,2199.0,2199.0
+1712,1712,Home & Living,Ergonomic Cushion,1,1723.85,1551.46
+1713,1713,Electronics,Mechanical Keyboard,1,3899.0,3314.15
+1714,1714,Apparel,Linen Tote,1,799.0,799.0
+1715,1715,Stationery & Books,Dual-Tip Pen Set,1,699.0,664.05
+1716,1716,Apparel,Linen Tote,1,918.85,918.85
+1717,1717,Electronics,Noise-Canceling Headset,1,5173.85,4915.16
+1718,1718,Stationery & Books,Analytics Handbook,2,999.0,1598.4
+1719,1719,Electronics,USB-C Hub,2,2199.0,4178.1
+1720,1720,Apparel,Running Sneakers,1,3499.0,3499.0
+1721,1721,Home & Living,Ergonomic Cushion,1,1499.0,1274.15
+1722,1722,Apparel,Running Sneakers,1,3499.0,3324.05
+1723,1723,Electronics,Mechanical Keyboard,1,3899.0,3119.2
+1724,1724,Electronics,Noise-Canceling Headset,1,4499.0,3599.2
+1725,1725,Apparel,Cotton Jacket,1,2799.0,2379.15
+1726,1726,Apparel,Linen Tote,1,799.0,719.1
+1727,1727,Electronics,Mechanical Keyboard,1,3899.0,3899.0
+1728,1728,Apparel,Cotton Jacket,1,2799.0,2799.0
+1729,1729,Home & Living,Ergonomic Cushion,2,1499.0,2398.4
+1730,1730,Electronics,USB-C Hub,1,2199.0,2199.0
+1731,1731,Electronics,Wireless Mouse,2,1299.0,2468.1
+1732,1732,Electronics,Wireless Mouse,1,1299.0,1299.0
+1733,1733,Home & Living,Ergonomic Cushion,1,1499.0,1499.0
+1734,1734,Electronics,Noise-Canceling Headset,1,4499.0,4049.1
+1735,1735,Apparel,Running Sneakers,2,3499.0,5598.4
+1736,1736,Stationery & Books,Analytics Handbook,2,999.0,1998.0
+1737,1737,Electronics,Noise-Canceling Headset,3,5173.85,15521.55
+1738,1738,Stationery & Books,Hardcover Dot Journal,1,549.0,439.2
+1739,1739,Stationery & Books,Hardcover Dot Journal,2,549.0,988.2
+1740,1740,Home & Living,Ceramic Desk Lamp,1,1699.0,1359.2
+1741,1741,Electronics,Noise-Canceling Headset,1,5173.85,5173.85
+1742,1742,Electronics,Wireless Mouse,1,1299.0,1299.0
+1743,1743,Electronics,USB-C Hub,2,2199.0,3738.3
+1744,1744,Home & Living,Minimalist Organizer,3,899.0,2697.0
+1745,1745,Home & Living,Minimalist Organizer,1,899.0,809.1
+1746,1746,Electronics,Wireless Mouse,1,1299.0,1104.15
+1747,1747,Electronics,Mechanical Keyboard,2,3899.0,7798.0
+1748,1748,Home & Living,Ergonomic Cushion,1,1499.0,1199.2
+1749,1749,Electronics,Mechanical Keyboard,1,3899.0,3314.15
+1750,1750,Electronics,USB-C Hub,1,2528.85,2528.85
+1751,1751,Apparel,Linen Tote,1,799.0,719.1
+1752,1752,Apparel,Running Sneakers,1,3499.0,3324.05
+1753,1753,Electronics,USB-C Hub,1,2528.85,2528.85
+1754,1754,Apparel,Cotton Jacket,1,2799.0,2659.05
+1755,1755,Electronics,Wireless Mouse,1,1493.85,1344.46
+1756,1756,Home & Living,Ergonomic Cushion,1,1499.0,1499.0
+1757,1757,Electronics,Noise-Canceling Headset,1,5173.85,5173.85
+1758,1758,Electronics,Wireless Mouse,1,1299.0,1299.0
+1759,1759,Stationery & Books,Dual-Tip Pen Set,1,699.0,664.05
+1760,1760,Electronics,Wireless Mouse,1,1493.85,1344.46
+1761,1761,Electronics,Wireless Mouse,1,1493.85,1493.85
+1762,1762,Stationery & Books,Dual-Tip Pen Set,1,803.85,763.66
+1763,1763,Home & Living,Minimalist Organizer,1,1033.85,982.16
+1764,1764,Electronics,Noise-Canceling Headset,1,5173.85,5173.85
+1765,1765,Home & Living,Ceramic Desk Lamp,1,1699.0,1699.0
+1766,1766,Home & Living,Ceramic Desk Lamp,1,1699.0,1529.1
+1767,1767,Electronics,USB-C Hub,1,2199.0,1979.1
+1768,1768,Electronics,Mechanical Keyboard,1,3899.0,3704.05
+1769,1769,Apparel,Linen Tote,1,799.0,719.1
+1770,1770,Electronics,USB-C Hub,2,2199.0,3958.2
+1771,1771,Apparel,Linen Tote,1,799.0,799.0
+1772,1772,Home & Living,Ceramic Desk Lamp,1,1953.85,1856.16
+1773,1773,Electronics,USB-C Hub,2,2199.0,4178.1
+1774,1774,Apparel,Running Sneakers,1,4023.85,3822.66
+1775,1775,Apparel,Running Sneakers,2,3499.0,6998.0
+1776,1776,Stationery & Books,Analytics Handbook,1,999.0,999.0
+1777,1777,Home & Living,Minimalist Organizer,1,899.0,809.1
+1778,1778,Electronics,USB-C Hub,3,2528.85,7586.55
+1779,1779,Apparel,Running Sneakers,1,3499.0,2799.2
+1780,1780,Electronics,Wireless Mouse,1,1299.0,1299.0
+1781,1781,Home & Living,Minimalist Organizer,1,899.0,854.05
+1782,1782,Home & Living,Minimalist Organizer,1,1033.85,1033.85
+1783,1783,Home & Living,Ergonomic Cushion,2,1723.85,3275.31
+1784,1784,Electronics,Noise-Canceling Headset,1,5173.85,5173.85
+1785,1785,Apparel,Running Sneakers,3,3499.0,10497.0
+1786,1786,Apparel,Cotton Jacket,1,2799.0,2659.05
+1787,1787,Apparel,Running Sneakers,1,3499.0,3149.1
+1788,1788,Apparel,Linen Tote,1,799.0,799.0
+1789,1789,Apparel,Cotton Jacket,1,2799.0,2799.0
+1790,1790,Apparel,Linen Tote,1,799.0,799.0
+1791,1791,Stationery & Books,Dual-Tip Pen Set,2,699.0,1328.1
+1792,1792,Stationery & Books,Analytics Handbook,1,999.0,899.1
+1793,1793,Electronics,Noise-Canceling Headset,2,5173.85,10347.7
+1794,1794,Electronics,Mechanical Keyboard,1,3899.0,3704.05
+1795,1795,Apparel,Running Sneakers,1,4023.85,4023.85
+1796,1796,Electronics,Mechanical Keyboard,2,3899.0,7798.0
+1797,1797,Home & Living,Minimalist Organizer,1,1033.85,982.16
+1798,1798,Electronics,Wireless Mouse,1,1299.0,1299.0
+1799,1799,Apparel,Linen Tote,3,918.85,2618.72
+1800,1800,Home & Living,Minimalist Organizer,1,899.0,809.1
+1801,1801,Apparel,Running Sneakers,1,3499.0,3499.0
+1802,1802,Electronics,Wireless Mouse,1,1493.85,1419.16
+1803,1803,Stationery & Books,Hardcover Dot Journal,1,631.35,631.35
+1804,1804,Stationery & Books,Analytics Handbook,2,999.0,1698.3
+1805,1805,Apparel,Linen Tote,2,799.0,1518.1
+1806,1806,Stationery & Books,Analytics Handbook,1,999.0,999.0
+1807,1807,Electronics,Wireless Mouse,1,1299.0,1169.1
+1808,1808,Home & Living,Ergonomic Cushion,1,1723.85,1637.66
+1809,1809,Electronics,Mechanical Keyboard,1,3899.0,3899.0
+1810,1810,Apparel,Running Sneakers,1,3499.0,3499.0
+1811,1811,Apparel,Linen Tote,1,799.0,679.15
+1812,1812,Electronics,Mechanical Keyboard,1,3899.0,3509.1
+1813,1813,Stationery & Books,Hardcover Dot Journal,2,549.0,1098.0
+1814,1814,Apparel,Running Sneakers,1,3499.0,3499.0
+1815,1815,Electronics,Wireless Mouse,1,1299.0,1299.0
+1816,1816,Electronics,Wireless Mouse,2,1299.0,2468.1
+1817,1817,Stationery & Books,Analytics Handbook,2,999.0,1798.2
+1818,1818,Apparel,Cotton Jacket,1,2799.0,2239.2
+1819,1819,Electronics,Mechanical Keyboard,1,3899.0,3509.1
+1820,1820,Home & Living,Ceramic Desk Lamp,1,1953.85,1563.08
+1821,1821,Apparel,Cotton Jacket,3,3218.85,8208.07
+1822,1822,Home & Living,Minimalist Organizer,2,1033.85,2067.7
+1823,1823,Electronics,Wireless Mouse,1,1299.0,1299.0
+1824,1824,Electronics,USB-C Hub,2,2528.85,4299.05
+1825,1825,Electronics,Mechanical Keyboard,2,4483.85,8967.7
+1826,1826,Home & Living,Minimalist Organizer,1,899.0,899.0
+1827,1827,Apparel,Running Sneakers,3,3499.0,10497.0
+1828,1828,Electronics,USB-C Hub,1,2199.0,2199.0
+1829,1829,Stationery & Books,Dual-Tip Pen Set,1,803.85,803.85
+1830,1830,Electronics,Mechanical Keyboard,1,3899.0,3899.0
+1831,1831,Apparel,Running Sneakers,1,4023.85,4023.85
+1832,1832,Home & Living,Minimalist Organizer,1,1033.85,982.16
+1833,1833,Electronics,USB-C Hub,2,2199.0,4398.0
+1834,1834,Stationery & Books,Hardcover Dot Journal,2,549.0,988.2
+1835,1835,Electronics,Mechanical Keyboard,2,3899.0,7408.1
+1836,1836,Stationery & Books,Hardcover Dot Journal,1,549.0,521.55
+1837,1837,Home & Living,Minimalist Organizer,1,1033.85,982.16
+1838,1838,Stationery & Books,Dual-Tip Pen Set,2,699.0,1328.1
+1839,1839,Apparel,Running Sneakers,2,4023.85,8047.7
+1840,1840,Electronics,Wireless Mouse,1,1299.0,1234.05
+1841,1841,Electronics,Mechanical Keyboard,1,3899.0,3899.0
+1842,1842,Home & Living,Ergonomic Cushion,3,1499.0,4047.3
+1843,1843,Apparel,Running Sneakers,2,4023.85,7645.31
+1844,1844,Electronics,USB-C Hub,1,2528.85,2402.41
+1845,1845,Stationery & Books,Dual-Tip Pen Set,1,699.0,699.0
+1846,1846,Electronics,Mechanical Keyboard,2,3899.0,7798.0
+1847,1847,Apparel,Linen Tote,1,799.0,799.0
+1848,1848,Stationery & Books,Analytics Handbook,2,999.0,1798.2
+1849,1849,Electronics,Mechanical Keyboard,1,3899.0,3119.2
+1850,1850,Apparel,Cotton Jacket,1,3218.85,2736.02
+1851,1851,Stationery & Books,Analytics Handbook,1,999.0,999.0
+1852,1852,Home & Living,Ceramic Desk Lamp,1,1953.85,1953.85
+1853,1853,Home & Living,Ceramic Desk Lamp,1,1699.0,1699.0
+1854,1854,Apparel,Linen Tote,1,918.85,872.91
+1855,1855,Home & Living,Minimalist Organizer,1,1033.85,1033.85
+1856,1856,Home & Living,Ceramic Desk Lamp,2,1699.0,3228.1
+1857,1857,Electronics,Mechanical Keyboard,1,4483.85,4259.66
+1858,1858,Stationery & Books,Analytics Handbook,1,999.0,899.1
+1859,1859,Electronics,Wireless Mouse,1,1299.0,1234.05
+1860,1860,Stationery & Books,Analytics Handbook,2,999.0,1798.2
+1861,1861,Home & Living,Ergonomic Cushion,2,1499.0,2848.1
+1862,1862,Home & Living,Minimalist Organizer,1,1033.85,930.46
+1863,1863,Electronics,Mechanical Keyboard,1,4483.85,4483.85
+1864,1864,Electronics,USB-C Hub,1,2528.85,2023.08
+1865,1865,Stationery & Books,Analytics Handbook,1,1148.85,1148.85
+1866,1866,Electronics,Wireless Mouse,1,1299.0,1169.1
+1867,1867,Home & Living,Ceramic Desk Lamp,1,1699.0,1699.0
+1868,1868,Electronics,USB-C Hub,1,2528.85,2528.85
+1869,1869,Electronics,Mechanical Keyboard,1,3899.0,3314.15
+1870,1870,Electronics,Wireless Mouse,2,1299.0,2598.0
+1871,1871,Home & Living,Ceramic Desk Lamp,2,1699.0,3398.0
+1872,1872,Stationery & Books,Analytics Handbook,1,1148.85,1148.85
+1873,1873,Apparel,Running Sneakers,1,4023.85,4023.85
+1874,1874,Electronics,USB-C Hub,2,2528.85,5057.7
+1875,1875,Home & Living,Minimalist Organizer,2,1033.85,1757.54
+1876,1876,Apparel,Running Sneakers,3,3499.0,9972.15
+1877,1877,Electronics,USB-C Hub,1,2199.0,1979.1
+1878,1878,Electronics,USB-C Hub,1,2528.85,2275.97
+1879,1879,Electronics,Mechanical Keyboard,3,3899.0,11697.0
+1880,1880,Stationery & Books,Dual-Tip Pen Set,1,699.0,559.2
+1881,1881,Electronics,Mechanical Keyboard,3,3899.0,11112.15
+1882,1882,Home & Living,Minimalist Organizer,1,899.0,809.1
+1883,1883,Stationery & Books,Dual-Tip Pen Set,1,699.0,559.2
+1884,1884,Electronics,Noise-Canceling Headset,3,4499.0,13497.0
+1885,1885,Home & Living,Ergonomic Cushion,1,1499.0,1499.0
+1886,1886,Apparel,Running Sneakers,1,3499.0,2974.15
+1887,1887,Electronics,Noise-Canceling Headset,3,5173.85,15521.55
+1888,1888,Electronics,USB-C Hub,1,2199.0,2199.0
+1889,1889,Home & Living,Ceramic Desk Lamp,1,1699.0,1614.05
+1890,1890,Home & Living,Ergonomic Cushion,1,1723.85,1637.66
+1891,1891,Home & Living,Minimalist Organizer,1,899.0,854.05
+1892,1892,Home & Living,Ergonomic Cushion,2,1723.85,3275.31
+1893,1893,Electronics,Wireless Mouse,1,1493.85,1493.85
+1894,1894,Stationery & Books,Analytics Handbook,3,999.0,2697.3
+1895,1895,Electronics,Noise-Canceling Headset,1,4499.0,4274.05
+1896,1896,Stationery & Books,Hardcover Dot Journal,1,631.35,505.08
+1897,1897,Electronics,Noise-Canceling Headset,1,5173.85,4915.16
+1898,1898,Home & Living,Ergonomic Cushion,2,1723.85,3447.7
+1899,1899,Stationery & Books,Hardcover Dot Journal,2,549.0,933.3
+1900,1900,Home & Living,Ergonomic Cushion,1,1723.85,1465.27
+1901,1901,Apparel,Running Sneakers,1,4023.85,3822.66
+1902,1902,Apparel,Linen Tote,1,799.0,719.1
+1903,1903,Electronics,Noise-Canceling Headset,2,4499.0,8998.0
+1904,1904,Electronics,Noise-Canceling Headset,2,5173.85,10347.7
+1905,1905,Stationery & Books,Analytics Handbook,1,999.0,949.05
+1906,1906,Apparel,Linen Tote,1,918.85,781.02
+1907,1907,Electronics,Wireless Mouse,3,1493.85,3809.32
+1908,1908,Home & Living,Ergonomic Cushion,1,1499.0,1424.05
+1909,1909,Electronics,Noise-Canceling Headset,1,5173.85,4656.47
+1910,1910,Home & Living,Minimalist Organizer,1,1033.85,930.46
+1911,1911,Apparel,Cotton Jacket,2,2799.0,5598.0
+1912,1912,Electronics,USB-C Hub,1,2199.0,1759.2
+1913,1913,Stationery & Books,Dual-Tip Pen Set,2,699.0,1398.0
+1914,1914,Stationery & Books,Dual-Tip Pen Set,1,803.85,763.66
+1915,1915,Apparel,Cotton Jacket,3,2799.0,7977.15
+1916,1916,Electronics,Mechanical Keyboard,1,4483.85,4259.66
+1917,1917,Stationery & Books,Hardcover Dot Journal,1,631.35,631.35
+1918,1918,Home & Living,Ergonomic Cushion,1,1723.85,1723.85
+1919,1919,Electronics,Mechanical Keyboard,2,3899.0,7408.1
+1920,1920,Electronics,USB-C Hub,2,2199.0,4178.1
+1921,1921,Home & Living,Minimalist Organizer,2,1033.85,1654.16
+1922,1922,Home & Living,Ergonomic Cushion,1,1723.85,1551.46
+1923,1923,Home & Living,Ceramic Desk Lamp,1,1953.85,1953.85
+1924,1924,Apparel,Running Sneakers,1,3499.0,2974.15
+1925,1925,Apparel,Linen Tote,1,799.0,799.0
+1926,1926,Home & Living,Ceramic Desk Lamp,3,1699.0,5097.0
+1927,1927,Home & Living,Ergonomic Cushion,1,1499.0,1199.2
+1928,1928,Home & Living,Minimalist Organizer,1,1033.85,1033.85
+1929,1929,Electronics,USB-C Hub,3,2199.0,5607.45
+1930,1930,Electronics,Mechanical Keyboard,3,3899.0,11697.0
+1931,1931,Apparel,Linen Tote,3,799.0,2277.15
+1932,1932,Stationery & Books,Analytics Handbook,3,1148.85,3446.55
+1933,1933,Electronics,Wireless Mouse,2,1493.85,2987.7
+1934,1934,Home & Living,Ceramic Desk Lamp,1,1699.0,1699.0
+1935,1935,Stationery & Books,Dual-Tip Pen Set,1,699.0,594.15
+1936,1936,Apparel,Cotton Jacket,1,2799.0,2799.0
+1937,1937,Stationery & Books,Hardcover Dot Journal,1,549.0,549.0
+1938,1938,Stationery & Books,Dual-Tip Pen Set,1,699.0,664.05
+1939,1939,Electronics,USB-C Hub,1,2199.0,2089.05
+1940,1940,Apparel,Cotton Jacket,1,2799.0,2379.15
+1941,1941,Electronics,Wireless Mouse,2,1299.0,2598.0
+1942,1942,Home & Living,Ceramic Desk Lamp,1,1699.0,1699.0
+1943,1943,Electronics,Mechanical Keyboard,1,3899.0,3509.1
+1944,1944,Apparel,Linen Tote,1,799.0,759.05
+1945,1945,Home & Living,Ergonomic Cushion,1,1499.0,1199.2
+1946,1946,Electronics,Wireless Mouse,1,1299.0,1299.0
+1947,1947,Apparel,Linen Tote,1,799.0,719.1
+1948,1948,Electronics,Wireless Mouse,1,1493.85,1419.16
+1949,1949,Apparel,Linen Tote,1,799.0,639.2
+1950,1950,Stationery & Books,Analytics Handbook,1,999.0,949.05
+1951,1951,Stationery & Books,Analytics Handbook,2,999.0,1598.4
+1952,1952,Home & Living,Ceramic Desk Lamp,1,1953.85,1953.85
+1953,1953,Electronics,Wireless Mouse,1,1493.85,1493.85
+1954,1954,Home & Living,Ergonomic Cushion,1,1723.85,1637.66
+1955,1955,Electronics,Wireless Mouse,1,1299.0,1104.15
+1956,1956,Stationery & Books,Dual-Tip Pen Set,1,803.85,803.85
+1957,1957,Electronics,Mechanical Keyboard,2,4483.85,8967.7
+1958,1958,Stationery & Books,Dual-Tip Pen Set,1,699.0,699.0
+1959,1959,Stationery & Books,Analytics Handbook,2,999.0,1798.2
+1960,1960,Home & Living,Minimalist Organizer,1,899.0,809.1
+1961,1961,Stationery & Books,Dual-Tip Pen Set,1,803.85,763.66
+1962,1962,Home & Living,Minimalist Organizer,2,899.0,1798.0
+1963,1963,Apparel,Running Sneakers,1,4023.85,4023.85
+1964,1964,Electronics,Mechanical Keyboard,2,4483.85,8967.7
+1965,1965,Stationery & Books,Dual-Tip Pen Set,1,699.0,559.2
+1966,1966,Home & Living,Minimalist Organizer,2,899.0,1798.0
+1967,1967,Apparel,Cotton Jacket,2,2799.0,5318.1
+1968,1968,Home & Living,Minimalist Organizer,1,899.0,854.05
+1969,1969,Electronics,USB-C Hub,3,2528.85,7586.55
+1970,1970,Home & Living,Ergonomic Cushion,1,1499.0,1349.1
+1971,1971,Electronics,Wireless Mouse,1,1299.0,1234.05
+1972,1972,Apparel,Linen Tote,1,799.0,759.05
+1973,1973,Apparel,Linen Tote,1,799.0,719.1
+1974,1974,Electronics,Wireless Mouse,1,1299.0,1169.1
+1975,1975,Home & Living,Ergonomic Cushion,1,1723.85,1379.08
+1976,1976,Electronics,USB-C Hub,2,2199.0,4178.1
+1977,1977,Electronics,Mechanical Keyboard,2,3899.0,7408.1
+1978,1978,Electronics,Mechanical Keyboard,2,4483.85,7622.55
+1979,1979,Electronics,Mechanical Keyboard,1,3899.0,3899.0
+1980,1980,Home & Living,Ceramic Desk Lamp,1,1699.0,1529.1
+1981,1981,Electronics,Wireless Mouse,1,1493.85,1493.85
+1982,1982,Electronics,Noise-Canceling Headset,2,4499.0,8098.2
+1983,1983,Electronics,Mechanical Keyboard,1,4483.85,4035.47
+1984,1984,Electronics,USB-C Hub,1,2528.85,2528.85
+1985,1985,Electronics,Wireless Mouse,1,1299.0,1234.05
+1986,1986,Electronics,Mechanical Keyboard,2,3899.0,7408.1
+1987,1987,Electronics,Mechanical Keyboard,2,4483.85,8519.32
+1988,1988,Home & Living,Minimalist Organizer,1,899.0,854.05
+1989,1989,Apparel,Cotton Jacket,2,2799.0,5038.2
+1990,1990,Stationery & Books,Dual-Tip Pen Set,1,699.0,664.05
+1991,1991,Apparel,Running Sneakers,1,3499.0,3499.0
+1992,1992,Apparel,Running Sneakers,1,3499.0,3499.0
+1993,1993,Home & Living,Ergonomic Cushion,1,1499.0,1199.2
+1994,1994,Apparel,Running Sneakers,3,4023.85,12071.55
+1995,1995,Electronics,Mechanical Keyboard,1,3899.0,3704.05
+1996,1996,Electronics,Wireless Mouse,1,1299.0,1104.15
+1997,1997,Electronics,USB-C Hub,1,2199.0,2089.05
+1998,1998,Home & Living,Ceramic Desk Lamp,1,1953.85,1953.85
+1999,1999,Home & Living,Minimalist Organizer,1,1033.85,982.16
+2000,2000,Apparel,Cotton Jacket,2,3218.85,5793.93
+2001,2001,Apparel,Linen Tote,2,799.0,1278.4
+2002,2002,Electronics,Mechanical Keyboard,1,4483.85,4035.47
+2003,2003,Apparel,Linen Tote,1,918.85,872.91
+2004,2004,Stationery & Books,Dual-Tip Pen Set,1,699.0,664.05
+2005,2005,Home & Living,Ceramic Desk Lamp,1,1699.0,1699.0
+2006,2006,Apparel,Running Sneakers,1,3499.0,3499.0
+2007,2007,Home & Living,Ergonomic Cushion,1,1499.0,1499.0
+2008,2008,Apparel,Cotton Jacket,3,2799.0,7137.45
+2009,2009,Electronics,Mechanical Keyboard,1,3899.0,3704.05
+2010,2010,Apparel,Cotton Jacket,2,2799.0,5598.0
+2011,2011,Electronics,Noise-Canceling Headset,1,5173.85,4915.16
+2012,2012,Electronics,USB-C Hub,1,2199.0,2199.0
+2013,2013,Home & Living,Ergonomic Cushion,1,1499.0,1349.1
+2014,2014,Apparel,Linen Tote,1,918.85,826.97
+2015,2015,Home & Living,Ceramic Desk Lamp,1,1953.85,1758.46
+2016,2016,Electronics,Noise-Canceling Headset,1,5173.85,4915.16
+2017,2017,Electronics,Mechanical Keyboard,1,3899.0,3899.0
+2018,2018,Electronics,USB-C Hub,1,2199.0,2199.0
+2019,2019,Electronics,Wireless Mouse,2,1299.0,2598.0
+2020,2020,Electronics,Mechanical Keyboard,1,3899.0,3509.1
+2021,2021,Apparel,Running Sneakers,1,3499.0,3324.05
+2022,2022,Electronics,Mechanical Keyboard,2,3899.0,7798.0
+2023,2023,Home & Living,Ergonomic Cushion,2,1499.0,2548.3
+2024,2024,Home & Living,Ergonomic Cushion,1,1723.85,1723.85
+2025,2025,Apparel,Running Sneakers,1,3499.0,3499.0
+2026,2026,Apparel,Cotton Jacket,2,2799.0,5598.0
+2027,2027,Apparel,Linen Tote,1,918.85,918.85
+2028,2028,Apparel,Running Sneakers,2,4023.85,8047.7
+2029,2029,Electronics,Wireless Mouse,2,1299.0,2338.2
+2030,2030,Apparel,Cotton Jacket,1,2799.0,2519.1
+2031,2031,Electronics,USB-C Hub,2,2528.85,4299.05
+2032,2032,Apparel,Cotton Jacket,1,2799.0,2239.2
+2033,2033,Electronics,Wireless Mouse,2,1493.85,2390.16
+2034,2034,Stationery & Books,Analytics Handbook,1,999.0,949.05
+2035,2035,Electronics,Wireless Mouse,2,1299.0,2078.4
+2036,2036,Apparel,Linen Tote,1,799.0,799.0
+2037,2037,Stationery & Books,Analytics Handbook,2,999.0,1998.0
+2038,2038,Electronics,Noise-Canceling Headset,3,4499.0,13497.0
+2039,2039,Electronics,Mechanical Keyboard,1,3899.0,3509.1
+2040,2040,Electronics,USB-C Hub,2,2199.0,3518.4
+2041,2041,Home & Living,Ceramic Desk Lamp,2,1699.0,3058.2
+2042,2042,Stationery & Books,Hardcover Dot Journal,2,631.35,1073.3
+2043,2043,Electronics,USB-C Hub,1,2199.0,2199.0
+2044,2044,Home & Living,Ergonomic Cushion,2,1499.0,2848.1
+2045,2045,Apparel,Cotton Jacket,1,2799.0,2799.0
+2046,2046,Electronics,USB-C Hub,2,2199.0,4178.1
+2047,2047,Home & Living,Ceramic Desk Lamp,1,1699.0,1529.1
+2048,2048,Electronics,Noise-Canceling Headset,2,4499.0,8548.1
+2049,2049,Home & Living,Minimalist Organizer,1,899.0,854.05
+2050,2050,Home & Living,Ergonomic Cushion,1,1499.0,1349.1
+2051,2051,Electronics,USB-C Hub,1,2528.85,2275.97
+2052,2052,Electronics,Mechanical Keyboard,1,4483.85,4483.85
+2053,2053,Stationery & Books,Analytics Handbook,1,1148.85,1091.41
+2054,2054,Home & Living,Ergonomic Cushion,2,1499.0,2698.2
+2055,2055,Apparel,Linen Tote,1,918.85,781.02
+2056,2056,Electronics,USB-C Hub,1,2199.0,1869.15
+2057,2057,Apparel,Linen Tote,1,799.0,799.0
+2058,2058,Home & Living,Minimalist Organizer,1,899.0,854.05
+2059,2059,Stationery & Books,Dual-Tip Pen Set,1,699.0,594.15
+2060,2060,Electronics,Mechanical Keyboard,3,3899.0,11697.0
+2061,2061,Electronics,USB-C Hub,2,2528.85,5057.7
+2062,2062,Apparel,Cotton Jacket,1,2799.0,2239.2
+2063,2063,Electronics,USB-C Hub,1,2199.0,2199.0
+2064,2064,Electronics,Mechanical Keyboard,1,4483.85,3587.08
+2065,2065,Electronics,Wireless Mouse,1,1299.0,1299.0
+2066,2066,Home & Living,Minimalist Organizer,1,1033.85,1033.85
+2067,2067,Electronics,Wireless Mouse,1,1299.0,1234.05
+2068,2068,Electronics,USB-C Hub,1,2199.0,1869.15
+2069,2069,Electronics,Mechanical Keyboard,1,3899.0,3509.1
+2070,2070,Apparel,Cotton Jacket,1,3218.85,3218.85
+2071,2071,Apparel,Running Sneakers,1,3499.0,3499.0
+2072,2072,Apparel,Running Sneakers,1,3499.0,3149.1
+2073,2073,Electronics,Mechanical Keyboard,1,3899.0,3314.15
+2074,2074,Electronics,Wireless Mouse,1,1299.0,1299.0
+2075,2075,Electronics,Mechanical Keyboard,1,4483.85,4483.85
+2076,2076,Electronics,Noise-Canceling Headset,1,4499.0,4049.1
+2077,2077,Electronics,Wireless Mouse,1,1493.85,1195.08
+2078,2078,Apparel,Running Sneakers,1,4023.85,4023.85
+2079,2079,Apparel,Cotton Jacket,1,3218.85,2736.02
+2080,2080,Electronics,Wireless Mouse,1,1299.0,1299.0
+2081,2081,Stationery & Books,Analytics Handbook,2,999.0,1998.0
+2082,2082,Home & Living,Minimalist Organizer,1,1033.85,1033.85
+2083,2083,Electronics,Mechanical Keyboard,1,4483.85,4483.85
+2084,2084,Stationery & Books,Hardcover Dot Journal,2,631.35,1262.7
+2085,2085,Apparel,Cotton Jacket,1,2799.0,2659.05
+2086,2086,Home & Living,Ergonomic Cushion,1,1499.0,1499.0
+2087,2087,Electronics,Noise-Canceling Headset,1,4499.0,3824.15
+2088,2088,Home & Living,Ergonomic Cushion,1,1499.0,1499.0
+2089,2089,Electronics,Mechanical Keyboard,1,3899.0,3314.15
+2090,2090,Home & Living,Ergonomic Cushion,1,1723.85,1637.66
+2091,2091,Electronics,Noise-Canceling Headset,3,4499.0,12822.15
+2092,2092,Home & Living,Minimalist Organizer,1,899.0,899.0
+2093,2093,Electronics,Wireless Mouse,1,1299.0,1299.0
+2094,2094,Electronics,USB-C Hub,1,2528.85,2528.85
+2095,2095,Electronics,Wireless Mouse,2,1299.0,2598.0
+2096,2096,Stationery & Books,Hardcover Dot Journal,3,549.0,1482.3
+2097,2097,Apparel,Linen Tote,3,799.0,2157.3
+2098,2098,Electronics,Wireless Mouse,1,1299.0,1234.05
+2099,2099,Home & Living,Minimalist Organizer,1,899.0,854.05
+2100,2100,Electronics,Wireless Mouse,1,1493.85,1419.16
+2101,2101,Apparel,Cotton Jacket,3,2799.0,7977.15
+2102,2102,Electronics,Wireless Mouse,1,1493.85,1493.85
+2103,2103,Electronics,Noise-Canceling Headset,1,5173.85,5173.85
+2104,2104,Apparel,Running Sneakers,1,3499.0,3149.1
+2105,2105,Home & Living,Minimalist Organizer,1,899.0,809.1
+2106,2106,Apparel,Linen Tote,1,799.0,799.0
+2107,2107,Electronics,Mechanical Keyboard,2,3899.0,6628.3
+2108,2108,Electronics,Noise-Canceling Headset,2,4499.0,8548.1
+2109,2109,Electronics,Noise-Canceling Headset,1,5173.85,5173.85
+2110,2110,Stationery & Books,Dual-Tip Pen Set,1,803.85,723.47
+2111,2111,Electronics,USB-C Hub,1,2528.85,2528.85
+2112,2112,Apparel,Running Sneakers,1,4023.85,3822.66
+2113,2113,Electronics,Mechanical Keyboard,1,3899.0,3704.05
+2114,2114,Home & Living,Ceramic Desk Lamp,1,1953.85,1953.85
+2115,2115,Stationery & Books,Analytics Handbook,1,999.0,999.0
+2116,2116,Electronics,Noise-Canceling Headset,3,4499.0,13497.0
+2117,2117,Electronics,Wireless Mouse,2,1493.85,2987.7
+2118,2118,Stationery & Books,Dual-Tip Pen Set,1,699.0,629.1
+2119,2119,Apparel,Linen Tote,1,799.0,759.05
+2120,2120,Apparel,Cotton Jacket,1,2799.0,2659.05
+2121,2121,Home & Living,Minimalist Organizer,1,899.0,899.0
+2122,2122,Electronics,Noise-Canceling Headset,2,5173.85,9830.32
+2123,2123,Home & Living,Ceramic Desk Lamp,1,1953.85,1660.77
+2124,2124,Home & Living,Ceramic Desk Lamp,1,1953.85,1563.08
+2125,2125,Stationery & Books,Dual-Tip Pen Set,2,699.0,1398.0
+2126,2126,Apparel,Linen Tote,1,799.0,759.05
+2127,2127,Home & Living,Ceramic Desk Lamp,3,1953.85,5861.55
+2128,2128,Stationery & Books,Dual-Tip Pen Set,1,699.0,664.05
+2129,2129,Electronics,Mechanical Keyboard,1,3899.0,3899.0
+2130,2130,Electronics,USB-C Hub,1,2199.0,2199.0
+2131,2131,Electronics,Mechanical Keyboard,1,3899.0,3119.2
+2132,2132,Electronics,Wireless Mouse,1,1493.85,1419.16
+2133,2133,Home & Living,Ergonomic Cushion,1,1499.0,1349.1
+2134,2134,Stationery & Books,Dual-Tip Pen Set,1,699.0,699.0
+2135,2135,Home & Living,Ergonomic Cushion,1,1499.0,1349.1
+2136,2136,Apparel,Cotton Jacket,1,2799.0,2659.05
+2137,2137,Stationery & Books,Dual-Tip Pen Set,3,699.0,2097.0
+2138,2138,Home & Living,Ceramic Desk Lamp,1,1953.85,1953.85
+2139,2139,Stationery & Books,Dual-Tip Pen Set,2,699.0,1328.1
+2140,2140,Apparel,Running Sneakers,3,3499.0,10497.0
+2141,2141,Electronics,USB-C Hub,1,2199.0,1869.15
+2142,2142,Home & Living,Ergonomic Cushion,2,1723.85,3447.7
+2143,2143,Electronics,Mechanical Keyboard,2,3899.0,7018.2
+2144,2144,Apparel,Running Sneakers,1,3499.0,2799.2
+2145,2145,Apparel,Cotton Jacket,1,3218.85,3057.91
+2146,2146,Electronics,Wireless Mouse,1,1299.0,1299.0
+2147,2147,Home & Living,Minimalist Organizer,1,1033.85,1033.85
+2148,2148,Apparel,Linen Tote,1,799.0,679.15
+2149,2149,Home & Living,Minimalist Organizer,1,1033.85,930.46
+2150,2150,Apparel,Cotton Jacket,1,2799.0,2659.05
+2151,2151,Stationery & Books,Dual-Tip Pen Set,1,803.85,723.47
+2152,2152,Home & Living,Ergonomic Cushion,1,1499.0,1199.2
+2153,2153,Electronics,Wireless Mouse,1,1299.0,1039.2
+2154,2154,Apparel,Running Sneakers,2,3499.0,6998.0
+2155,2155,Apparel,Linen Tote,1,799.0,679.15
+2156,2156,Electronics,USB-C Hub,1,2199.0,1869.15
+2157,2157,Electronics,Noise-Canceling Headset,1,5173.85,4915.16
+2158,2158,Electronics,USB-C Hub,2,2199.0,4178.1
+2159,2159,Electronics,Wireless Mouse,1,1299.0,1104.15
+2160,2160,Electronics,USB-C Hub,1,2199.0,2199.0
+2161,2161,Electronics,Noise-Canceling Headset,1,4499.0,3599.2
+2162,2162,Apparel,Running Sneakers,1,3499.0,3149.1
+2163,2163,Electronics,Mechanical Keyboard,1,3899.0,3509.1
+2164,2164,Stationery & Books,Hardcover Dot Journal,1,549.0,521.55
+2165,2165,Apparel,Cotton Jacket,1,2799.0,2659.05
+2166,2166,Apparel,Running Sneakers,1,4023.85,4023.85
+2167,2167,Electronics,Noise-Canceling Headset,2,4499.0,8098.2
+2168,2168,Electronics,USB-C Hub,1,2528.85,2528.85
+2169,2169,Electronics,USB-C Hub,1,2528.85,2528.85
+2170,2170,Home & Living,Minimalist Organizer,2,899.0,1798.0
+2171,2171,Apparel,Running Sneakers,2,4023.85,7242.93
+2172,2172,Electronics,Mechanical Keyboard,1,4483.85,4483.85
+2173,2173,Electronics,Noise-Canceling Headset,2,4499.0,8998.0
+2174,2174,Electronics,USB-C Hub,1,2528.85,2275.97
+2175,2175,Electronics,Wireless Mouse,2,1493.85,2390.16
+2176,2176,Electronics,Wireless Mouse,1,1493.85,1493.85
+2177,2177,Electronics,USB-C Hub,1,2199.0,2199.0
+2178,2178,Home & Living,Ceramic Desk Lamp,1,1699.0,1529.1
