@@ -163,10 +163,10 @@ def main():
             "pareto_top20_revenue_share_pct": top20_share,
             "repeat_buyer_pct": round(float((rfm["frequency"] > 1).mean() * 100), 2),
         },
-        "monthly": monthly_df.to_dict(orient="records"),
-        "regions": region_df.to_dict(orient="records"),
-        "categories": cat_df.to_dict(orient="records"),
-        "rfm_segments": seg_summary.to_dict(orient="records"),
+        "monthly": monthly_df.replace({np.nan: None}).to_dict(orient="records"),
+        "regions": region_df.replace({np.nan: None}).to_dict(orient="records"),
+        "categories": cat_df.replace({np.nan: None}).to_dict(orient="records"),
+        "rfm_segments": seg_summary.replace({np.nan: None}).to_dict(orient="records"),
         "mall_clusters": [
             {
                 "cluster": int(c),
