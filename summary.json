@@ -1,0 +1,219 @@
+{
+  "kpis": {
+    "total_customers": 650,
+    "total_orders": 2178,
+    "total_revenue": 6518883.89,
+    "total_profit": 1874758.11,
+    "avg_order_value": 2993.06,
+    "pareto_top20_revenue_share_pct": 46.33,
+    "repeat_buyer_pct": 80.62
+  },
+  "monthly": [
+    {
+      "month": "2025-01",
+      "order_count": 9,
+      "revenue": 18693.85,
+      "profit": 4972.4,
+      "avg_order_value": 2077.09,
+      "mom_growth_pct": NaN
+    },
+    {
+      "month": "2025-02",
+      "order_count": 19,
+      "revenue": 61148.2,
+      "profit": 16643.92,
+      "avg_order_value": 3218.33,
+      "mom_growth_pct": 227.1
+    },
+    {
+      "month": "2025-03",
+      "order_count": 38,
+      "revenue": 112407.6,
+      "profit": 33225.62,
+      "avg_order_value": 2958.09,
+      "mom_growth_pct": 83.83
+    },
+    {
+      "month": "2025-04",
+      "order_count": 61,
+      "revenue": 170309.4,
+      "profit": 47853.17,
+      "avg_order_value": 2791.96,
+      "mom_growth_pct": 51.51
+    },
+    {
+      "month": "2025-05",
+      "order_count": 94,
+      "revenue": 275962.85,
+      "profit": 79390.89,
+      "avg_order_value": 2935.77,
+      "mom_growth_pct": 62.04
+    },
+    {
+      "month": "2025-06",
+      "order_count": 126,
+      "revenue": 365550.5,
+      "profit": 105795.98,
+      "avg_order_value": 2901.19,
+      "mom_growth_pct": 32.46
+    },
+    {
+      "month": "2025-07",
+      "order_count": 168,
+      "revenue": 496313.5,
+      "profit": 132265.83,
+      "avg_order_value": 2954.25,
+      "mom_growth_pct": 35.77
+    },
+    {
+      "month": "2025-08",
+      "order_count": 220,
+      "revenue": 632116.6,
+      "profit": 180978.96,
+      "avg_order_value": 2873.26,
+      "mom_growth_pct": 27.36
+    },
+    {
+      "month": "2025-09",
+      "order_count": 224,
+      "revenue": 647497.35,
+      "profit": 186880.3,
+      "avg_order_value": 2890.61,
+      "mom_growth_pct": 2.43
+    },
+    {
+      "month": "2025-10",
+      "order_count": 327,
+      "revenue": 1053633.02,
+      "profit": 310570.84,
+      "avg_order_value": 3222.12,
+      "mom_growth_pct": 62.72
+    },
+    {
+      "month": "2025-11",
+      "order_count": 419,
+      "revenue": 1298876.37,
+      "profit": 372592.22,
+      "avg_order_value": 3099.94,
+      "mom_growth_pct": 23.28
+    },
+    {
+      "month": "2025-12",
+      "order_count": 473,
+      "revenue": 1386374.65,
+      "profit": 403587.98,
+      "avg_order_value": 2931.02,
+      "mom_growth_pct": 6.74
+    }
+  ],
+  "regions": [
+    {
+      "region": "South India",
+      "customers": 191,
+      "total_orders": 653,
+      "revenue": 2051511.82,
+      "profit": 579283.3
+    },
+    {
+      "region": "West India",
+      "customers": 190,
+      "total_orders": 629,
+      "revenue": 1912284.68,
+      "profit": 557001.75
+    },
+    {
+      "region": "North India",
+      "customers": 167,
+      "total_orders": 570,
+      "revenue": 1597179.39,
+      "profit": 460063.69
+    },
+    {
+      "region": "East India",
+      "customers": 102,
+      "total_orders": 326,
+      "revenue": 957908.0,
+      "profit": 278409.37
+    }
+  ],
+  "categories": [
+    {
+      "category": "Electronics",
+      "units_sold": 1165,
+      "revenue": 3511536.11
+    },
+    {
+      "category": "Apparel",
+      "units_sold": 728,
+      "revenue": 1743157.13
+    },
+    {
+      "category": "Home & Living",
+      "units_sold": 687,
+      "revenue": 929999.78
+    },
+    {
+      "category": "Stationery & Books",
+      "units_sold": 454,
+      "revenue": 334190.87
+    }
+  ],
+  "rfm_segments": [
+    {
+      "segment": "Champions",
+      "customers": 177,
+      "avg_monetary": 18688.18,
+      "total_revenue": 3307807.62
+    },
+    {
+      "segment": "Loyal Customers",
+      "customers": 146,
+      "avg_monetary": 11251.31,
+      "total_revenue": 1642691.95
+    },
+    {
+      "segment": "Potential Loyalists",
+      "customers": 214,
+      "avg_monetary": 5840.04,
+      "total_revenue": 1249769.11
+    },
+    {
+      "segment": "At-Risk",
+      "customers": 113,
+      "avg_monetary": 2819.6,
+      "total_revenue": 318615.21
+    }
+  ],
+  "mall_clusters": [
+    {
+      "cluster": 0,
+      "count": 81,
+      "avg_income": 55.3,
+      "avg_score": 49.5
+    },
+    {
+      "cluster": 1,
+      "count": 39,
+      "avg_income": 86.5,
+      "avg_score": 82.1
+    },
+    {
+      "cluster": 2,
+      "count": 22,
+      "avg_income": 25.7,
+      "avg_score": 79.4
+    },
+    {
+      "cluster": 3,
+      "count": 35,
+      "avg_income": 88.2,
+      "avg_score": 17.1
+    },
+    {
+      "cluster": 4,
+      "count": 23,
+      "avg_income": 26.3,
+      "avg_score": 20.9
+    }
+  ]
+}
